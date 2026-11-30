@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "The Economy Is Resilient. We, the People, Are Exhausted.",
+      "date": "2026-11-24",
+      "type": "podcast",
+      "excerpt": "Season 2, Episode 2: Housing, work, tariffs, and the global economy—and why “it’s still growing” is not a good enough answer.",
+      "link": "https://moralrevolution.substack.com/p/the-economy-is-resilient-we-the-people"
+    },
+    {
       "title": "The 2008 financial crisis isn’t over yet",
       "date": "2026-11-10",
       "type": "podcast",
@@ -13,13 +20,6 @@
       "type": "podcast",
       "excerpt": "Is this even a useful term? What language should we use instead?",
       "link": "https://moralrevolution.substack.com/p/the-problem-with-christian-nationalism"
-    },
-    {
-      "title": "The Italian Invention of Christian Democracy",
-      "date": "2026-07-14",
-      "type": "podcast",
-      "excerpt": "The \"political spirituality\" that shaped the democratic order after fascism",
-      "link": "https://moralrevolution.substack.com/p/the-italian-invention-of-christian"
     }
   ]
 }
