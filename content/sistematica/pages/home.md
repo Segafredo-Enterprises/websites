@@ -17,7 +17,7 @@ at_work:
   photo_alt: An LED road sign reading CLIMATE CHANGE AT WORK in a Brooklyn park, with the Manhattan skyline behind
   title: Climate change *at* work
   text: Finance, ecology and everyday life are one system. The work starts from there.
-  credit: "Climate Signs, an artwork by Justin Brice Guariglia · Sunset Park, Brooklyn · Photo: Laura Segafredo"
+  credit: "Justin Brice Guariglia, *Climate Signals*, 2018. Installation view at Sunset Park, Brooklyn. Photo: © [Justin Brice Guariglia](https://justinbrice.com/), courtesy of the artist and The Climate Museum."
 practice_areas:
   - title: Research & strategic analysis
     text: |-
@@ -28,7 +28,7 @@ practice_areas:
     text: |-
       I provide research and advisory support to organizations seeking to connect investment practice with climate resilience, social and ecological outcomes, and durable value creation.
 
-      This can include work on sustainable and faith-aligned investment approaches, thematic and impact strategies, financial products, and the evolving materiality of environmental and social factors.
+      This can include work on sustainable and values-aligned investment approaches, thematic and impact strategies, financial products, and the evolving materiality of environmental and social factors.
   - title: Thought leadership & convening
     text: |-
       I help organizations develop research, narratives, and forums that bring complex ideas into productive public and professional conversation.
@@ -39,7 +39,7 @@ engagements:
   title: Eight ways in
   items:
     - Sustainable, values-aligned and impact index and active-investment product ideation, strategy and development
-    - Research on the drivers of financial performance in non-traditional investment approaches, including sustainable and faith-aligned strategies
+    - Research on the drivers of financial performance in non-traditional investment approaches, including sustainable and values-aligned strategies
     - Thematic, impact, and climate-resilience investment strategy
     - Market, policy, and regulatory analysis
     - Research design, report development, and editorial support

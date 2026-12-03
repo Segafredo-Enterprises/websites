@@ -7,5 +7,5 @@ link_label: Read about the research
 link_url: https://bountifulfinancial.com/bountiful-financial-debuts-landmark-research-on-catholic-indices-at-conference-held-in-rome/
 date: 2026-05-01
 featured: true
-order: 7
+order: 2
 ---

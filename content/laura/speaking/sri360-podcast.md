@@ -6,5 +6,5 @@ abstract: A conversation with Scott Arnell about my path from energy and climate
 link_label: Listen to the conversation
 link_url: https://sri360.com/podcast/laura-segafredo/
 featured: true
-order: 2
+order: 4
 ---

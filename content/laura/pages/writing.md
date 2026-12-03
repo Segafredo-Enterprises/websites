@@ -21,8 +21,7 @@ questions:
   - { label: Question one, question: What do our economies ask us to value?, colour: c1 }
   - { label: Question two, question: "What forms of life do they make possible, or foreclose?", colour: c2 }
   - label: Question three
-    question: "Institutions rooted in dignity, solidarity, care?"
-    text: What would it mean to build institutions rooted in dignity, solidarity, care, and ecological responsibility?
+    question: "How can we build institutions rooted in dignity, solidarity, care?"
     colour: c4
 substack:
   title: Latest from Substack

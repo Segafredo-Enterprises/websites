@@ -6,5 +6,5 @@ abstract: A contribution to MSCI’s conference on financing the low-carbon tran
 link_label: Read the conference recap
 link_url: https://www.msci.com/research-and-insights/blog-post/capital-for-climate-action-conference-key-takeaways
 featured: true
-order: 3
+order: 6
 ---
