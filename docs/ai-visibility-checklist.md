@@ -11,8 +11,6 @@ sui domini veri: le anteprime Netlify sono protette da login.
 
 Priorità alta (oggi sono nel testo pubblico, e un assistente AI li leggerebbe come fatti):
 
-- [ ] **Testimonianza segnaposto su Sistematica** ("A short client quotation goes here…", "Client name").
-      Sostituirla con una vera o svuotare la citazione per nasconderla.
 - [ ] **Didascalia "Caption to come"** sotto la foto di About (sezione apparizioni).
 - [ ] **Contatto esplicito**: oggi c'è solo il modulo. Quando esiste l'indirizzo email dedicato
       (vedi launch checklist), pubblicarlo; va aggiunto anche al JSON-LD (`contactPoint`).
@@ -36,8 +34,6 @@ Speaking & Press:
 
 Immagini:
 
-- [ ] **Foto Nasdaq**: la didascalia dice "Ringing the bell at Nasdaq", l'alt text "speaking at the Economic Club
-      of New York at Nasdaq". Allinearli a quello che la foto mostra davvero.
 - [ ] **Alt text**: ho aggiunto il cognome. Controllare che ogni descrizione sia esatta e,
       dove si sa, nominare l'evento o il luogo (es. "Laura Segafredo greeting a guest at a conference dinner": quale?).
 - [ ] **Logo e favicon** definitivi, e immagini di condivisione (già in launch checklist).

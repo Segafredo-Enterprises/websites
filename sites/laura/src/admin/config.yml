@@ -1206,6 +1206,11 @@ collections:
               - label: Photo description (alt text)
                 name: photo_alt
                 widget: string
+              - label: Photo caption
+                name: photo_caption
+                widget: string
+                required: false
+                hint: Short line under the photo. Leave empty to show none.
               - label: Eyebrow
                 name: eyebrow
                 widget: string
