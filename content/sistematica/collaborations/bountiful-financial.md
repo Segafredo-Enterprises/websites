@@ -6,6 +6,6 @@ links:
   - { label: Catholic index research, url: "https://bountifulfinancial.com/bountiful-financial-debuts-landmark-research-on-catholic-indices-at-conference-held-in-rome/" }
   - { label: Bountiful Financial, url: "https://bountifulfinancial.com/" }
 image: /media/vatican.jpg
-image_alt: Laura presenting at the Pontifical Academy of Social Sciences
+image_alt: Laura Segafredo presenting at the Pontifical Academy of Social Sciences
 order: 2
 ---

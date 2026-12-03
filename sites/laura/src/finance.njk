@@ -2,6 +2,11 @@
 layout: layouts/laura-page.njk
 bodyClass: pg-c2
 permalink: /finance/
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: WebPage
+sources:
+  - content/laura/pages/finance.md
+  - content/shared/roles
 eleventyComputed:
   description: "{{ pages.finance.description | safe }}"
   title: "{{ pages.finance.title | safe }}"

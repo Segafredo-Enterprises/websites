@@ -1,4 +1,23 @@
+# Search engines and AI assistants are welcome to read, index and cite this site.
+# The AI crawlers are named explicitly, so the welcome is clear even where a default is "deny".
 User-agent: *
+Allow: /
+{% if site.id == "laura" %}Disallow: /admin/
+{% endif %}
+# OpenAI (ChatGPT search, training, user requests)
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+# Anthropic (Claude search, training, user requests)
+User-agent: Claude-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+# Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+# Google Gemini and Apple Intelligence (tokens: they use the normal Googlebot and Applebot crawls)
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 {% if site.id == "laura" %}Disallow: /admin/
 {% endif %}

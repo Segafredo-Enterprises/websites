@@ -2,6 +2,11 @@
 layout: layouts/laura-page.njk
 bodyClass: pg-c3
 permalink: /moral-revolution/
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: CollectionPage
+sources:
+  - content/laura/pages/writing.md
+  - sites/laura/src/_data/substack.json
 eleventyComputed:
   description: "{{ pages.writing.description | safe }}"
   title: "{{ pages.writing.title | safe }}"

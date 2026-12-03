@@ -2,6 +2,11 @@
 layout: layouts/laura-page.njk
 bodyClass: pg-c4
 permalink: /about/
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: ProfilePage
+sources:
+  - content/laura/pages/about.md
+  - content/shared/roles
 eleventyComputed:
   description: "{{ pages.about.description | safe }}"
   title: "{{ pages.about.title | safe }}"

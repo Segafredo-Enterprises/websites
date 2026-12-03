@@ -73,7 +73,7 @@ testimonial:
   organization: organization · placeholder
 about:
   photo: /media/nasdaq.jpg
-  photo_alt: Laura speaking at the Economic Club of New York at Nasdaq
+  photo_alt: Laura Segafredo speaking at the Economic Club of New York at Nasdaq
   eyebrow: About
   name: Laura Segafredo, PhD
   title_line: Economist, climate-finance leader, researcher, and educator.

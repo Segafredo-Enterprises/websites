@@ -35,6 +35,6 @@ appearances:
     - Cornell University
     - Duke University
   photo: /media/about-event.jpg
-  photo_alt: Laura greeting a guest at a conference dinner
+  photo_alt: Laura Segafredo greeting a guest at a conference dinner
   photo_caption: Caption to come
 ---

@@ -7,6 +7,7 @@ import path from "node:path";
 import { imageSize } from "image-size";
 import { configurePerformance } from "./performance.js";
 import { loadFolder, loadFiles, md, setOwnUrls, isExternal } from "./content-collections.js";
+import { lastModified, structuredData, plain } from "./seo.js";
 
 const SM = '<span class="sm">Sistem<i>at</i>ica</span>';
 const brand = (s) => esc(s).replace(/Sistem(?:\(at\)|at)ica/g, SM);
@@ -37,6 +38,10 @@ export function configureSite(eleventyConfig, site) {
 
   // Page texts (one file per page, edited in the CMS "Pages" collection): pages.home, pages.about, …
   eleventyConfig.addGlobalData("pages", () => loadFiles(`${contentDir}/pages`));
+  // Page texts of every site (llms.txt of one site describes the other too): sitePages.sistematica.home, …
+  eleventyConfig.addGlobalData("sitePages", () =>
+    Object.fromEntries(Object.keys(urls).map((id) => [id, loadFiles(`content/${id}/pages`)]))
+  );
 
   // CMS collections (Markdown files in content/). Available in every template of every site.
   eleventyConfig.addGlobalData("speaking", () => loadFolder("content/laura/speaking"));
@@ -106,6 +111,11 @@ export function configureSite(eleventyConfig, site) {
     new Date(d).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })
   );
 
+  // For search engines and AI assistants (see seo.js): last content change, JSON-LD, plain text
+  eleventyConfig.addFilter("lastModified", lastModified);
+  eleventyConfig.addFilter("structuredData", structuredData);
+  eleventyConfig.addFilter("plain", plain);
+
   // Absolute URL on this site, for canonical links, social tags and the sitemap
   eleventyConfig.addFilter("absUrl", (p, base) => new URL(p, base).href);
 
@@ -127,6 +137,10 @@ export function configureSite(eleventyConfig, site) {
     permalink: "/sitemap.xml",
     eleventyExcludeFromCollections: true,
   });
+  eleventyConfig.addTemplate("llms.njk", `{% include "partials/llms-${site}.njk" %}`, {
+    permalink: "/llms.txt",
+    eleventyExcludeFromCollections: true,
+  });
   eleventyConfig.addTemplate("robots.njk", `{% include "partials/robots.njk" %}`, {
     permalink: "/robots.txt",
     eleventyExcludeFromCollections: true,
@@ -141,6 +155,19 @@ export function configureSite(eleventyConfig, site) {
       return `<a${attrs}>${body}${note}</a>`;
     });
   });
+
+  // llms.txt is plain text: undo the HTML escaping that Nunjucks applies to every {{ value }}.
+  eleventyConfig.addTransform("plain-text", function (text) {
+    if (!(this.page.outputPath || "").endsWith(".txt")) return text;
+    return text
+      .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&")
+      .replace(/\n{3,}/g, "\n\n");
+  });
+
+  // "2026-05-01" -> "May 2026" (talks are known by month; the CMS date field always needs a day)
+  eleventyConfig.addFilter("monthYear", (d) =>
+    new Date(d).toLocaleDateString("en-US", { year: "numeric", month: "long", timeZone: "UTC" })
+  );
 
   // Runs after the link transform: responsive images, bundled CSS and JS.
   configurePerformance(eleventyConfig, site);

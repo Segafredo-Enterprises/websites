@@ -2,6 +2,8 @@
 title: Laura Segafredo
 url: https://laurasegafredo.com
 lang: en
+# Title of the home page in browser tabs, search results and AI assistants
+home_title: Laura Segafredo · Researcher, investor, advisor, and educator
 description: Researcher, investor, advisor, and educator working across finance, ecology, ethics, and political economy.
 # Colour theme applied to <html data-theme="..."> (see shared/css/themes.css): primari, terra, verde, notte
 theme: primari

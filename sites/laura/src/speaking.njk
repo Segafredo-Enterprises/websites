@@ -2,6 +2,11 @@
 layout: layouts/laura-page.njk
 bodyClass: pg-off
 permalink: /speaking/
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: CollectionPage
+sources:
+  - content/laura/pages/speaking.md
+  - content/laura/speaking
 eleventyComputed:
   description: "{{ pages.speaking.description | safe }}"
   title: "{{ pages.speaking.title | safe }}"

@@ -723,6 +723,13 @@ collections:
             name: lang
             widget: hidden
             default: en
+          - label: Home page title
+            name: home_title
+            widget: string
+            required: false
+            hint: >-
+              Title of the home page in browser tabs, search results and AI assistants. Say who or what this is in a few
+              words. If empty, the site name is used.
           - label: Default search description
             name: description
             widget: text
@@ -1323,6 +1330,13 @@ collections:
             name: lang
             widget: hidden
             default: en
+          - label: Home page title
+            name: home_title
+            widget: string
+            required: false
+            hint: >-
+              Title of the home page in browser tabs, search results and AI assistants. Say who or what this is in a few
+              words. If empty, the site name is used.
           - label: Default search description
             name: description
             widget: text

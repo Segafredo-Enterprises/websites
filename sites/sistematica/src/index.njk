@@ -1,5 +1,11 @@
 ---
 layout: layouts/sistematica.njk
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: WebPage
+sources:
+  - content/sistematica/pages/home.md
+  - content/sistematica/collaborations
+  - content/shared/roles
 eleventyComputed:
   title: ""
   description: "{{ pages.home.description | safe }}"
