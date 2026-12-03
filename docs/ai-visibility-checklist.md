@@ -13,7 +13,7 @@ Priorità alta (oggi sono nel testo pubblico, e un assistente AI li leggerebbe c
 
 - [ ] **Testimonianza segnaposto su Sistematica** ("A short client quotation goes here…", "Client name").
       Sostituirla con una vera o svuotare la citazione per nasconderla.
-- [ ] **Didascalie "Caption to come"** sotto la foto di About (sezione apparizioni) e di Finance & Climate (boards).
+- [ ] **Didascalia "Caption to come"** sotto la foto di About (sezione apparizioni).
 - [ ] **Contatto esplicito**: oggi c'è solo il modulo. Quando esiste l'indirizzo email dedicato
       (vedi launch checklist), pubblicarlo; va aggiunto anche al JSON-LD (`contactPoint`).
 
@@ -23,8 +23,9 @@ Bio e fatti (servono informazioni da Laura, il sito oggi non le contiene):
       Due o tre frasi fattuali in terza persona in About aiutano molto gli assistenti AI.
 - [ ] **Dettagli verificabili**: dove e in cosa ha conseguito il PhD, ruolo e anni in BlackRock,
       altri incarichi passati con date. Sono i fatti che un LLM cerca per una risposta del tipo "chi è".
-- [ ] **Nome di Tony Annett**: in un abstract compare come "Anthony Annett". Scegliere una forma
-      (o scrivere "Anthony (Tony) Annett" la prima volta).
+- [ ] **Nome di Tony Annett**: nelle pagine Moral Revolution è "Tony Annett", nelle voci di Speaking
+      (lettera FT sull'AI, podcast Humanistic Management) "Anthony Annett". Per un LLM possono sembrare due persone:
+      scegliere una forma, o scrivere "Anthony (Tony) Annett" almeno una volta.
 
 Speaking & Press:
 
@@ -35,6 +36,8 @@ Speaking & Press:
 
 Immagini:
 
+- [ ] **Foto Nasdaq**: la didascalia dice "Ringing the bell at Nasdaq", l'alt text "speaking at the Economic Club
+      of New York at Nasdaq". Allinearli a quello che la foto mostra davvero.
 - [ ] **Alt text**: ho aggiunto il cognome. Controllare che ogni descrizione sia esatta e,
       dove si sa, nominare l'evento o il luogo (es. "Laura Segafredo greeting a guest at a conference dinner": quale?).
 - [ ] **Logo e favicon** definitivi, e immagini di condivisione (già in launch checklist).
