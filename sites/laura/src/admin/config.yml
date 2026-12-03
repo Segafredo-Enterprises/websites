@@ -769,6 +769,17 @@ collections:
               - label: Sistematica
                 name: sistematica
                 widget: string
+          - label: Education
+            name: education
+            widget: list
+            required: false
+            summary: "{{fields.degree}}, {{fields.institution}}"
+            hint: Not shown on the pages. Used in the summary for AI assistants (llms.txt) and in the search-engine data.
+            fields:
+              - { label: Degree, name: degree, widget: string, hint: "e.g. PhD, MSc, BA, Visiting Scholar" }
+              - { label: Field, name: field, widget: string, required: false }
+              - { label: Institution, name: institution, widget: string }
+              - { label: Year, name: year, widget: string, required: false }
           - label: Footer
             name: footer
             widget: object

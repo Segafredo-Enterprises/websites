@@ -77,6 +77,14 @@ function entities() {
     jobTitle: roles.map((r) => `${r.role}, ${plain(r.organization)}`),
     worksFor: orgRoles.filter((r) => r.group === "Advisory & investment" || r === columbia).map(org),
     affiliation: orgRoles.filter((r) => r.group === "Boards & other initiatives").map(org),
+    alumniOf: [...new Set((laura.education || []).filter((e) => !/visiting/i.test(e.degree)).map((e) => e.institution))]
+      .map((name) => ({ "@type": "CollegeOrUniversity", name })),
+    hasCredential: (laura.education || []).filter((e) => !/visiting/i.test(e.degree)).map((e) => ({
+      "@type": "EducationalOccupationalCredential",
+      name: [e.degree, e.field].filter(Boolean).join(", "),
+      credentialCategory: "degree",
+      recognizedBy: { "@type": "CollegeOrUniversity", name: e.institution },
+    })),
     knowsAbout: [...themes, ...(lauraPages.teaching.research?.interests || [])],
     address: { "@type": "PostalAddress", addressLocality: "New York", addressRegion: "NY", addressCountry: "US" },
     sameAs: [laura.links.linkedin, laura.links.substack, columbia?.link_url].filter(Boolean),

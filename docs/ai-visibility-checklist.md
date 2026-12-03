@@ -19,8 +19,8 @@ Bio e fatti (servono informazioni da Laura, il sito oggi non le contiene):
 
 - [ ] **Bio breve in terza persona sul sito di Laura.** C'è solo su Sistematica; la pagina About è in prima persona.
       Due o tre frasi fattuali in terza persona in About aiutano molto gli assistenti AI.
-- [ ] **Dettagli verificabili**: dove e in cosa ha conseguito il PhD, ruolo e anni in BlackRock,
-      altri incarichi passati con date. Sono i fatti che un LLM cerca per una risposta del tipo "chi è".
+- [ ] **Dettagli verificabili**: la formazione è ora nelle impostazioni del sito (CMS: Settings (Laura) > Education),
+      presa dal profilo Columbia SIPA. Mancano gli anni dei titoli, e ruolo e anni in BlackRock e negli incarichi passati. Sono i fatti che un LLM cerca per una risposta del tipo "chi è".
 - [ ] **Nome di Tony Annett**: nelle pagine Moral Revolution è "Tony Annett", nelle voci di Speaking
       (lettera FT sull'AI, podcast Humanistic Management) "Anthony Annett". Per un LLM possono sembrare due persone:
       scegliere una forma, o scrivere "Anthony (Tony) Annett" almeno una volta.

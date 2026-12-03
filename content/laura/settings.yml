@@ -16,6 +16,13 @@ links:
   apple_podcasts: https://podcasts.apple.com/us/podcast/moral-revolution-podcast/id1837541394
   spotify: https://open.spotify.com/show/4tMKxIh7bxORHCPt9SjpT8
   sistematica: https://sistematica.biz
+# Education, not shown on the pages: used in llms.txt and the schema.org data for AI assistants.
+# Source: Columbia SIPA faculty profile.
+education:
+  - { degree: PhD, field: Energy Studies, institution: University of Padova }
+  - { degree: Visiting Scholar, field: Business and Public Policy, institution: "University of California, Berkeley", year: "2005" }
+  - { degree: MSc, field: Industrial Economics, institution: Toulouse School of Economics }
+  - { degree: "BA, summa cum laude", field: Economics, institution: University of Padova }
 footer:
   text: Laura Segafredo · New York City
   linkedin_label: LinkedIn

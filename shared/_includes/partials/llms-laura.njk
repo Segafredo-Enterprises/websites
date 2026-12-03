@@ -13,7 +13,12 @@
 - Contact: contact form at {{ "/#contact" | absUrl(site.url) }} (talks, interviews, collaborations); LinkedIn: {{ site.links.linkedin }}
 - Advisory work: Sistematica Research & Advisory, {{ urls.sistematica }}/
 
-## Current roles
+{% if site.education.length %}## Education
+{% for e in site.education %}
+- {{ e.degree }}{% if e.field %}, {{ e.field }}{% endif %}, {{ e.institution }}{% if e.year %} ({{ e.year }}){% endif %}
+{%- endfor %}
+
+{% endif %}## Current roles
 {% for r in roles %}
 - {{ r.role }}, {{ r.organization | plain }}{% if r.link_url %}: {{ r.link_url | absUrl(site.url) }}{% endif %}{% if r.body %}. {{ r.body | plain }}{% endif %}
 {%- endfor %}
