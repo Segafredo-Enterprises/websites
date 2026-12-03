@@ -32,7 +32,7 @@ eleventyComputed:
   <div class="aw-t">
     <p class="aw-big">{{ aw.title | soft | safe }}</p>
     <p>{{ aw.text }}</p>
-    <small>{{ aw.credit }}</small>
+    <small>{{ aw.credit | md | replace("<p>", "") | replace("</p>", "") | trim | safe }}</small>
   </div>
 </div></section>
 

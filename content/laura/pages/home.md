@@ -1,9 +1,9 @@
 ---
 title: Home
-description: "Laura Segafredo is a researcher, investor, advisor, and educator working across finance, ecology, ethics, and political economy in New York City."
+description: "Laura Segafredo is an economist, investor, entrepreneur and educator working across finance, ecology, ethics, and political economy in New York City."
 hero:
   name_lines: [Laura, Segafredo]
-  tagline: Researcher, investor, advisor, and educator. Lifelong student. Lover of beauty. Aspiring farmer.
+  tagline: Economist, investor, entrepreneur and educator. Lifelong student. Lover of beauty. Aspiring farmer philosopher.
   intro: "My work spans finance, ecology, ethics, and political economy, from building businesses and advising organizations to teaching, writing, and hosting conversations. What connects these pursuits is a question: how can economic and financial systems better serve human and more-than-human flourishing, ecological resilience, and the common good?"
   buttons:
     - { label: Explore my work, url: "#areas" }

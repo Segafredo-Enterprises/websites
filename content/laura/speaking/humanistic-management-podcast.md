@@ -6,5 +6,5 @@ abstract: A conversation with Anthony Annett about the moral imagination needed 
 link_label: Listen to the conversation
 link_url: https://humanisticmanagement.international/podcast/transforming-finance-and-economics-as-moral-revolution-laura-segafredo-and-tony-annett/
 featured: true
-order: 6
+order: 5
 ---

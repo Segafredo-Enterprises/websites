@@ -7,7 +7,7 @@ hero:
   intro: Finance is never merely technical. Its categories, incentives, time horizons, and assumptions shape which futures are made investable, and which communities, ecosystems, and forms of value remain overlooked.
   photo: /media/finance-climate.jpg
   photo_alt: Laura presenting research on ecosystem degradation
-  photo_caption: Research presentation
+  photo_caption: Presenting at the NY Stock Exchange
 work:
   eyebrow: The work
   body: My work in finance and climate focuses on the relationship between rigorous analysis, long-term value creation, resilience, and the broader social and ecological systems within which markets operate.
@@ -15,5 +15,5 @@ advisory_heading: Advisory and investment
 boards_heading: Boards & other initiatives
 boards_photo: /media/nasdaq.jpg
 boards_photo_alt: Laura speaking at the Economic Club of New York at Nasdaq
-boards_photo_caption: Caption to come
+boards_photo_caption: Ringing the bell at Nasdaq
 ---

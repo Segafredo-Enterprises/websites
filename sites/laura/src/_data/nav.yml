@@ -3,6 +3,6 @@
 - { label: About, url: /about/ }
 - { label: Writing & Podcast, url: /moral-revolution/ }
 - { label: Finance & Climate, url: /finance/ }
-- { label: Teaching, url: /teaching/ }
+- { label: Teaching & Research, url: /teaching/ }
 - { label: Speaking & Press, url: /speaking/ }
 - { label: Contact, url: "/#contact" }

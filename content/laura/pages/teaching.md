@@ -7,7 +7,7 @@ hero:
   intro: My teaching focuses on the practice of sustainable finance, drawing on my experience helping to develop the field within capital markets.
   photo: /media/teaching.jpg
   photo_alt: Laura speaking outdoors by a lake
-  photo_caption: Teaching outdoors
+  photo_caption: Teaching and preaching with the Earth
 columbia:
   eyebrow: School of International and Public Affairs, Columbia University
   profile_label: Visit faculty profile
