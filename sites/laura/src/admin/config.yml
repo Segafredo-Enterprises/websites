@@ -774,12 +774,22 @@ collections:
             widget: list
             required: false
             summary: "{{fields.degree}}, {{fields.institution}}"
-            hint: Not shown on the pages. Used in the summary for AI assistants (llms.txt) and in the search-engine data.
+            hint: Not shown on the pages. Used in the summary for AI assistants (llms.txt) and in the search-engine data. Newest first.
             fields:
               - { label: Degree, name: degree, widget: string, hint: "e.g. PhD, MSc, BA, Visiting Scholar" }
               - { label: Field, name: field, widget: string, required: false }
               - { label: Institution, name: institution, widget: string }
-              - { label: Year, name: year, widget: string, required: false }
+              - { label: Years, name: years, widget: string, required: false, hint: "e.g. 2003–2006" }
+          - label: Career
+            name: career
+            widget: list
+            required: false
+            summary: "{{fields.role}}, {{fields.organization}}"
+            hint: Not shown on the pages. Used in the summary for AI assistants (llms.txt) and in the search-engine data. Newest first.
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Organization, name: organization, widget: string }
+              - { label: Years, name: years, widget: string, required: false, hint: "e.g. 2017–2021 or 2024–present" }
           - label: Footer
             name: footer
             widget: object

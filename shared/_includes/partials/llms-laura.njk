@@ -15,7 +15,12 @@
 
 {% if site.education.length %}## Education
 {% for e in site.education %}
-- {{ e.degree }}{% if e.field %}, {{ e.field }}{% endif %}, {{ e.institution }}{% if e.year %} ({{ e.year }}){% endif %}
+- {{ e.degree }}{% if e.field %}, {{ e.field }}{% endif %}, {{ e.institution }}{% if e.years %} ({{ e.years }}){% endif %}
+{%- endfor %}
+
+{% endif %}{% if site.career.length %}## Career
+{% for c in site.career %}
+- {{ c.role }}, {{ c.organization }}{% if c.years %} ({{ c.years }}){% endif %}
 {%- endfor %}
 
 {% endif %}## Current roles

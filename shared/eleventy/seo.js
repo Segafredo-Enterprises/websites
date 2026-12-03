@@ -82,9 +82,10 @@ function entities() {
     hasCredential: (laura.education || []).filter((e) => !/visiting/i.test(e.degree)).map((e) => ({
       "@type": "EducationalOccupationalCredential",
       name: [e.degree, e.field].filter(Boolean).join(", "),
-      credentialCategory: "degree",
+      credentialCategory: /master|phd|msc|laurea|ba\b/i.test(e.degree) ? "degree" : undefined,
       recognizedBy: { "@type": "CollegeOrUniversity", name: e.institution },
     })),
+    // Past roles from the CMS career list, as roles with dates (schema.org OrganizationRole)
     knowsAbout: [...themes, ...(lauraPages.teaching.research?.interests || [])],
     address: { "@type": "PostalAddress", addressLocality: "New York", addressRegion: "NY", addressCountry: "US" },
     sameAs: [laura.links.linkedin, laura.links.substack, columbia?.link_url].filter(Boolean),
