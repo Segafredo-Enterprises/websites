@@ -27,7 +27,8 @@ Speaking & Press:
 - [ ] **Date**: solo l'intervento in Vaticano ha una data. Aggiungere il mese a ogni voce
       (campo Date nel CMS): le voci datate diventano `Event` o `Article` con data nel JSON-LD.
       Basta il mese: il sito mostra e dichiara solo mese e anno.
-- [ ] **NABE**: manca il link.
+- [ ] **NABE**: la pagina NABE indica come moderatore Andres Prieto (Vivid Economics), non Ellen Hughes-Cromwick
+      (Third Way) come nel testo del sito. Verificare con Laura.
 
 Immagini:
 

@@ -73,7 +73,7 @@ Lower the DNS TTL a day ahead if the domains are already in use, and note the cu
 ## 7. Before announcing
 
 - [ ] Replace the placeholder testimonial on Sistematica, or clear its quotation to hide it.
-- [ ] Add the NABE link, if there is one.
+- [x] Add the NABE link (event page on nabe.com).
 - [ ] Replace the placeholder favicon and share images when the logo is ready.
 - [ ] Test a shared link with the LinkedIn Post Inspector.
 - [ ] Submit both `sitemap.xml` files in Google Search Console.
