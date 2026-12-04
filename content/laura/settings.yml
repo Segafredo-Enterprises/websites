@@ -18,6 +18,7 @@ links:
   sistematica: https://sistematica.biz
 # Education and career, not shown on the pages: used in llms.txt and the schema.org data for AI assistants.
 # Source: Laura's LinkedIn profile (December 2026). Newest first.
+# NatureAlpha and Bountiful Financial are left out on purpose: they are clients of Sistematica, not Laura's own roles.
 education:
   - { degree: Master's degree, field: Theology and Ecology, institution: Princeton Theological Seminary, years: 2025–2026 }
   - { degree: PhD, field: Applied Economics/Energy Studies, institution: University of Padova, years: 2003–2006 }
@@ -25,8 +26,6 @@ education:
   - { degree: MSc, field: Industrial Economics, institution: Toulouse School of Economics, years: 2003–2004 }
   - { degree: "Laurea (BA), summa cum laude", field: Economics, institution: University of Padova, years: 1997–2002 }
 career:
-  - { role: Chief Growth Officer, organization: NatureAlpha, years: 2024–present }
-  - { role: Strategic Advisor, organization: Bountiful Financial, years: 2025–present }
   - { role: Adjunct Professor, organization: "Columbia University, School of International and Public Affairs", years: 2023–present }
   - { role: "Managing Director, Global Head of Sustainable Product and Portfolio Research", organization: BlackRock, years: 2021–2024 }
   - { role: "Director, Fixed Income ESG Investing", organization: BlackRock, years: 2017–2021 }

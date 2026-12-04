@@ -20,8 +20,6 @@ Bio e fatti (servono informazioni da Laura, il sito oggi non le contiene):
       Due o tre frasi fattuali in terza persona in About aiutano molto gli assistenti AI.
 - [x] **Dettagli verificabili**: formazione e carriera, presi da LinkedIn, sono nelle impostazioni del sito
       (CMS: Settings (Laura) > Education e Career). Vanno aggiornati lì quando cambiano.
-- [ ] **Ruoli attuali**: su LinkedIn Laura è Chief Growth Officer di NatureAlpha (dal 2024) e Strategic Advisor di
-      Bountiful Financial (dal 2025). Sul sito compaiono solo come collaborazioni di Sistematica. Decidere se aggiungerli ai ruoli.
 - [ ] **Princeton Theological Seminary**: su LinkedIn c'è un Master in Theology and Ecology (2025–2026). Il sito cita solo la Farminary. Sono i fatti che un LLM cerca per una risposta del tipo "chi è".
 - [ ] **Nome di Tony Annett**: nelle pagine Moral Revolution è "Tony Annett", nelle voci di Speaking
       (lettera FT sull'AI, podcast Humanistic Management) "Anthony Annett". Per un LLM possono sembrare due persone:
