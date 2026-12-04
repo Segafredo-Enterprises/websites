@@ -16,6 +16,12 @@ links:
   apple_podcasts: https://podcasts.apple.com/us/podcast/moral-revolution-podcast/id1837541394
   spotify: https://open.spotify.com/show/4tMKxIh7bxORHCPt9SjpT8
   sistematica: https://sistematica.biz
+# Co-host of Moral Revolution. "Tony" is the name everyone uses; "Anthony" is his formal name
+# (FT letters, some podcasts). Used in llms.txt and the schema.org data, so both names read as one person.
+cohost:
+  name: Tony Annett
+  formal_name: Anthony Annett
+  url: https://substack.com/@tonyannett
 # Education and career, not shown on the pages: used in llms.txt and the schema.org data for AI assistants.
 # Source: Laura's LinkedIn profile (December 2026). Newest first.
 # NatureAlpha and Bountiful Financial are left out on purpose: they are clients of Sistematica, not Laura's own roles.

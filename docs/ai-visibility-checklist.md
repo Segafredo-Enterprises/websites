@@ -21,9 +21,6 @@ Bio e fatti (servono informazioni da Laura, il sito oggi non le contiene):
 - [x] **Dettagli verificabili**: formazione e carriera, presi da LinkedIn, sono nelle impostazioni del sito
       (CMS: Settings (Laura) > Education e Career). Vanno aggiornati lì quando cambiano.
 - [ ] **Princeton Theological Seminary**: su LinkedIn c'è un Master in Theology and Ecology (2025–2026). Il sito cita solo la Farminary. Sono i fatti che un LLM cerca per una risposta del tipo "chi è".
-- [ ] **Nome di Tony Annett**: nelle pagine Moral Revolution è "Tony Annett", nelle voci di Speaking
-      (lettera FT sull'AI, podcast Humanistic Management) "Anthony Annett". Per un LLM possono sembrare due persone:
-      scegliere una forma, o scrivere "Anthony (Tony) Annett" almeno una volta.
 
 Speaking & Press:
 

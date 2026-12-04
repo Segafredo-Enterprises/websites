@@ -54,7 +54,16 @@ function entities() {
     lauraSite: `${laura.url}/#website`,
     sisSite: `${sis.url}/#website`,
     podcast: `${laura.url}/moral-revolution/#podcast`,
+    cohost: laura.cohost?.url || `${laura.url}/#cohost`,
   };
+  // Tony Annett: one Person with both names, so "Tony" and "Anthony" Annett read as the same man
+  const cohost = laura.cohost && clean({
+    "@type": "Person",
+    "@id": ids.cohost,
+    name: laura.cohost.name,
+    alternateName: laura.cohost.formal_name,
+    url: laura.cohost.url,
+  });
   const about = sisPages.home.about;
   const org = (r) =>
     r.organization.startsWith("Sistematica")
@@ -90,6 +99,7 @@ function entities() {
     address: { "@type": "PostalAddress", addressLocality: "New York", addressRegion: "NY", addressCountry: "US" },
     sameAs: [laura.links.linkedin, laura.links.substack, columbia?.link_url].filter(Boolean),
     contactPoint: { "@type": "ContactPoint", contactType: "Talks, interviews, collaborations", url: `${laura.url}/#contact` },
+    knows: cohost ? { "@id": ids.cohost } : undefined,
   };
 
   const h = sisPages.home;
@@ -116,30 +126,35 @@ function entities() {
     contactPoint: { "@type": "ContactPoint", contactType: "Inquiries", url: `${sis.url}/#contact` },
   };
 
-  return { laura, sis, ids, person, organization, lauraPages };
+  return { laura, sis, ids, person, organization, lauraPages, cohost };
 }
 
 // Typed entries for the Speaking & Press list. Events only where a date exists: an event needs one.
-function speakingItem(item, ids) {
+function speakingItem(item, ids, cohost) {
+  // Laura, plus Tony Annett when the entry names him (by either name)
+  const people = [{ "@id": ids.person }];
+  if (cohost && [cohost.name, cohost.alternateName].some((n) => n && String(item.abstract || "").includes(n.split(" ").pop()))) {
+    people.push({ "@id": ids.cohost });
+  }
   const base = { name: plain(item.title), description: plain(item.abstract), url: item.link_url || undefined };
   const outlet = { "@type": "Organization", name: item.outlet };
   const date = isoMonth(item.date);
   switch (item.type) {
     case "Podcast":
-      return { "@type": "PodcastEpisode", ...base, partOfSeries: { "@type": "PodcastSeries", name: item.outlet }, actor: { "@id": ids.person } };
+      return { "@type": "PodcastEpisode", ...base, partOfSeries: { "@type": "PodcastSeries", name: item.outlet }, actor: people };
     case "Letter":
     case "Article":
-      return { "@type": "Article", ...base, headline: plain(item.title), author: { "@id": ids.person }, publisher: outlet, datePublished: date };
+      return { "@type": "Article", ...base, headline: plain(item.title), author: people, publisher: outlet, datePublished: date };
     default:
       return date
-        ? { "@type": "Event", ...base, startDate: date, organizer: outlet, location: { "@type": "Place", name: item.outlet }, performer: { "@id": ids.person } }
-        : { "@type": "CreativeWork", ...base, genre: item.type, publisher: outlet, contributor: { "@id": ids.person } };
+        ? { "@type": "Event", ...base, startDate: date, organizer: outlet, location: { "@type": "Place", name: item.outlet }, performer: people }
+        : { "@type": "CreativeWork", ...base, genre: item.type, publisher: outlet, contributor: people };
   }
 }
 
 // The whole JSON-LD graph of one page. `d` holds the page's template data.
 export function structuredData(d) {
-  const { laura, sis, ids, person, organization, lauraPages } = entities();
+  const { laura, sis, ids, person, organization, lauraPages, cohost } = entities();
   const isLaura = d.site.id === "laura";
   const pageUrl = abs(d.page.url, d.site.url);
   const website = isLaura
@@ -161,10 +176,10 @@ export function structuredData(d) {
   if (kind === "ProfilePage") webpage.mainEntity = { "@id": ids.person };
   if (!isLaura) webpage.mainEntity = { "@id": ids.org };
 
-  const graph = [website, webpage, person, organization];
+  const graph = [website, webpage, person, organization, ...(cohost ? [cohost] : [])];
 
   if (d.page.url === "/speaking/" && d.speaking?.length) {
-    webpage.mainEntity = { "@type": "ItemList", itemListElement: d.speaking.map((item, i) => ({ "@type": "ListItem", position: i + 1, item: speakingItem(item, ids) })) };
+    webpage.mainEntity = { "@type": "ItemList", itemListElement: d.speaking.map((item, i) => ({ "@type": "ListItem", position: i + 1, item: speakingItem(item, ids, cohost) })) };
   }
   if (d.page.url === "/moral-revolution/") {
     const mr = lauraPages.writing;
@@ -176,7 +191,7 @@ export function structuredData(d) {
       url: laura.links.substack,
       webFeed: laura.links.substack_feed,
       sameAs: [laura.links.apple_podcasts, laura.links.spotify],
-      author: [{ "@id": ids.person }, { "@type": "Person", name: "Tony Annett" }],
+      author: [{ "@id": ids.person }, cohost ? { "@id": ids.cohost } : undefined].filter(Boolean),
     };
     graph.push(series);
     const items = d.substack?.items || [];

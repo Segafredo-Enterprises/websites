@@ -769,6 +769,15 @@ collections:
               - label: Sistematica
                 name: sistematica
                 widget: string
+          - label: Moral Revolution co-host
+            name: cohost
+            widget: object
+            required: false
+            hint: Not shown on the pages. Tells AI assistants and search engines that both names are the same person.
+            fields:
+              - { label: Usual name, name: name, widget: string }
+              - { label: Formal name, name: formal_name, widget: string, required: false }
+              - { label: Profile link, name: url, widget: string, required: false }
           - label: Education
             name: education
             widget: list

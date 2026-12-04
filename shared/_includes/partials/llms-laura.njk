@@ -36,7 +36,8 @@
 ## Moral Revolution
 {{ sitePages.laura.writing.project.body | plain }}
 
-- Substack: {{ site.links.substack }}
+{% if site.cohost %}- Co-host: {{ site.cohost.name }}{% if site.cohost.formal_name %} (formally {{ site.cohost.formal_name }}: the same person){% endif %}{% if site.cohost.url %}, {{ site.cohost.url }}{% endif %}
+{% endif %}- Substack: {{ site.links.substack }}
 - Apple Podcasts: {{ site.links.apple_podcasts }}
 - Spotify: {{ site.links.spotify }}
 {% if substack.items.length %}
