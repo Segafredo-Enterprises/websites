@@ -16,25 +16,21 @@ Priorità alta (oggi sono nel testo pubblico, e un assistente AI li leggerebbe c
 
 Bio e fatti (servono informazioni da Laura, il sito oggi non le contiene):
 
-- [ ] **Bio breve in terza persona sul sito di Laura.** C'è solo su Sistematica; la pagina About è in prima persona.
-      Due o tre frasi fattuali in terza persona in About aiutano molto gli assistenti AI.
+- [ ] **Bio breve in terza persona sul sito di Laura** (rimandata per ora). C'è solo su Sistematica; la pagina About è in prima persona.
 - [x] **Dettagli verificabili**: formazione e carriera, presi da LinkedIn, sono nelle impostazioni del sito
       (CMS: Settings (Laura) > Education e Career). Vanno aggiornati lì quando cambiano.
 - [ ] **Princeton Theological Seminary**: su LinkedIn c'è un Master in Theology and Ecology (2025–2026). Il sito cita solo la Farminary.
 
 Speaking & Press:
 
-- [ ] **Date**: solo il Vaticano e NABE hanno una data. Aggiungere il mese a ogni voce
-      (campo Date nel CMS): le voci datate diventano `Event` o `Article` con data nel JSON-LD.
-      Basta il mese: il sito mostra e dichiara solo mese e anno.
-- [ ] **NABE**: la pagina NABE indica come moderatore Andres Prieto (Vivid Economics), non Ellen Hughes-Cromwick
-      (Third Way) come nel testo del sito. Verificare con Laura.
+- [x] **Date**: solo il Vaticano e NABE hanno una data. Per scelta di Laura le altre voci restano senza.
+- [x] **NABE**: link e data aggiunti; il testo resta com'è.
 
 Immagini:
 
 - [ ] **Alt text**: ho aggiunto il cognome. Controllare che ogni descrizione sia esatta e,
       dove si sa, nominare l'evento o il luogo.
-- [ ] **Logo e favicon** definitivi, e immagini di condivisione (già in launch checklist).
+- [x] **Logo Sistematica** (civetta squadrata O2, rifinita): header, favicon, immagine di condivisione, icona app e `logo` nel JSON-LD.
 
 Facoltativo:
 

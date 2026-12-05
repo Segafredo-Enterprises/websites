@@ -2,7 +2,9 @@
    White, a pale mint, a deep and a bright green, and one small solar-yellow field. An "energy meter"
    of vertical bars stands in for the colour columns of the personal site. Loaded after k.css. */
 .mockbar a{color:var(--c4)}
-.brand .smark{width:16px;height:30px}
+/* Owl logo: eyes as tall as the capitals and resting on the baseline, gap 0.6 × cap height (logo guide O2) */
+.brand{align-items:baseline;gap:.42em}
+.brand .smark{width:1.6em;height:.96em}
 .brand .p{color:var(--c2)}
 nav li a:hover{background:var(--soft)!important;color:var(--ink)!important}
 .btn:hover{background:var(--c2);color:var(--on-c2)}

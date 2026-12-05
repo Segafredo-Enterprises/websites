@@ -112,6 +112,8 @@ function entities() {
     description: plain(h.hero.lead),
     slogan: plain(h.hero.subtitle),
     image: abs(sis.share_image, sis.url),
+    // The owl mark (logo "civetta squadrata O2"), square, from sites/sistematica/static/logo.png
+    logo: { "@type": "ImageObject", url: `${sis.url}/logo.png`, width: 512, height: 512 },
     founder: { "@id": ids.person },
     address: { "@type": "PostalAddress", addressLocality: "New York", addressRegion: "NY", addressCountry: "US" },
     knowsAbout: h.practice_areas.map((a) => plain(a.title)),
