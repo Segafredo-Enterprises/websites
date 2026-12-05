@@ -20,11 +20,11 @@ Bio e fatti (servono informazioni da Laura, il sito oggi non le contiene):
       Due o tre frasi fattuali in terza persona in About aiutano molto gli assistenti AI.
 - [x] **Dettagli verificabili**: formazione e carriera, presi da LinkedIn, sono nelle impostazioni del sito
       (CMS: Settings (Laura) > Education e Career). Vanno aggiornati lì quando cambiano.
-- [ ] **Princeton Theological Seminary**: su LinkedIn c'è un Master in Theology and Ecology (2025–2026). Il sito cita solo la Farminary. Sono i fatti che un LLM cerca per una risposta del tipo "chi è".
+- [ ] **Princeton Theological Seminary**: su LinkedIn c'è un Master in Theology and Ecology (2025–2026). Il sito cita solo la Farminary.
 
 Speaking & Press:
 
-- [ ] **Date**: solo l'intervento in Vaticano ha una data. Aggiungere il mese a ogni voce
+- [ ] **Date**: solo il Vaticano e NABE hanno una data. Aggiungere il mese a ogni voce
       (campo Date nel CMS): le voci datate diventano `Event` o `Article` con data nel JSON-LD.
       Basta il mese: il sito mostra e dichiara solo mese e anno.
 - [ ] **NABE**: la pagina NABE indica come moderatore Andres Prieto (Vivid Economics), non Ellen Hughes-Cromwick
