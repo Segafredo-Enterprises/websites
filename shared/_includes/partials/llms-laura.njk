@@ -1,0 +1,62 @@
+{#- /llms.txt for laurasegafredo.com: a plain summary for AI assistants (https://llmstxt.org).
+    Everything comes from the CMS content, so it stays in step with the pages. -#}
+{%- set home = sitePages.laura.home -%}{%- set sisHome = sitePages.sistematica.home -%}
+# {{ site.title }}
+
+> {{ home.description }}
+
+{{ sisHome.about.bio | plain }}
+
+- Based in: New York City
+- {{ home.hero.tagline }}
+- Areas of work: {{ home.hero.themes_line | replace(" · ", ", ") | plain }}
+- Contact: contact form at {{ "/#contact" | absUrl(site.url) }} (talks, interviews, collaborations); LinkedIn: {{ site.links.linkedin }}
+- Advisory work: Sistematica Research & Advisory, {{ urls.sistematica }}/
+
+{% if site.education.length %}## Education
+{% for e in site.education %}
+- {{ e.degree }}{% if e.field %}, {{ e.field }}{% endif %}, {{ e.institution }}{% if e.years %} ({{ e.years }}){% endif %}
+{%- endfor %}
+
+{% endif %}{% if site.career.length %}## Career
+{% for c in site.career %}
+- {{ c.role }}, {{ c.organization }}{% if c.years %} ({{ c.years }}){% endif %}
+{%- endfor %}
+
+{% endif %}## Current roles
+{% for r in roles %}
+- {{ r.role }}, {{ r.organization | plain }}{% if r.link_url %}: {{ r.link_url | absUrl(site.url) }}{% endif %}{% if r.body %}. {{ r.body | plain }}{% endif %}
+{%- endfor %}
+
+## Pages
+{% for item in [["About", "/about/", "about"], ["Finance & Climate", "/finance/", "finance"], ["Teaching & Research", "/teaching/", "teaching"], ["Moral Revolution: writing & podcast", "/moral-revolution/", "writing"], ["Speaking & Press", "/speaking/", "speaking"]] %}
+- [{{ item[0] }}]({{ item[1] | absUrl(site.url) }}): {{ sitePages.laura[item[2]].description }}
+{%- endfor %}
+
+## Moral Revolution
+{{ sitePages.laura.writing.project.body | plain }}
+
+{% if site.cohost %}- Co-host: {{ site.cohost.name }}{% if site.cohost.formal_name %} (formally {{ site.cohost.formal_name }}: the same person){% endif %}{% if site.cohost.url %}, {{ site.cohost.url }}{% endif %}
+{% endif %}- Substack: {{ site.links.substack }}
+- Apple Podcasts: {{ site.links.apple_podcasts }}
+- Spotify: {{ site.links.spotify }}
+{% if substack.items.length %}
+Latest posts:
+{% for post in substack.items %}
+- [{{ post.title }}]({{ post.link }}) ({{ "Podcast" if post.type == "podcast" else "Essay" }}{% if post.date %}, {{ post.date }}{% endif %})
+{%- endfor %}
+{% endif %}
+## Selected press, conversations and speaking
+{% for item in speaking %}
+- {% if item.link_url %}[{{ item.title }}]({{ item.link_url }}){% else %}{{ item.title }}{% endif %} ({{ item.outlet }}, {{ item.type }}{% if item.date %}, {{ item.date | monthYear }}{% endif %}): {{ item.abstract }}
+{%- endfor %}
+
+## Teaching and research
+{{ sitePages.laura.teaching.research.body | plain }}
+
+{{ sitePages.laura.teaching.research.interests_heading }}:
+{% for i in sitePages.laura.teaching.research.interests %}
+- {{ i }}
+{%- endfor %}
+
+Faculty profile: {{ sitePages.laura.teaching.columbia.profile_url }}

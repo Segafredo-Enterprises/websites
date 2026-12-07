@@ -2,6 +2,8 @@
 title: Sistematica
 url: https://sistematica.biz
 lang: en
+# Title of the home page in browser tabs, search results and AI assistants
+home_title: Sistematica Research & Advisory · Independent research and advisory on sustainable finance
 description: Independent research and advisory at the intersection of finance, social and ecological systems, and long-term value creation.
 # Colour theme applied to <html data-theme="..."> (see shared/css/themes.css): primari, terra, verde, notte
 theme: verde

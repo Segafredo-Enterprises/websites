@@ -73,8 +73,9 @@ Lower the DNS TTL a day ahead if the domains are already in use, and note the cu
 ## 7. Before announcing
 
 - [ ] Replace the placeholder testimonial on Sistematica, or clear its quotation to hide it.
-- [ ] Add the NABE link, if there is one.
-- [ ] Replace the placeholder favicon and share images when the logo is ready.
+- [x] Add the NABE link (event page on nabe.com).
+- [x] Sistematica: owl logo (O2, refined) in the header, favicon, share image and app icon.
+- [ ] Laura: final favicon and share image, if they change.
 - [ ] Test a shared link with the LinkedIn Post Inspector.
 - [ ] Submit both `sitemap.xml` files in Google Search Console.
 - [ ] Check a wrong address on each site to see the 404 page.

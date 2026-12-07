@@ -2,6 +2,11 @@
 layout: layouts/laura-page.njk
 bodyClass: pg-c4
 permalink: /about/
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: ProfilePage
+sources:
+  - content/laura/pages/about.md
+  - content/shared/roles
 eleventyComputed:
   description: "{{ pages.about.description | safe }}"
   title: "{{ pages.about.title | safe }}"
@@ -27,6 +32,6 @@ eleventyComputed:
 <section class="wrap p-sec"><div class="p-two p-with-photo">
   <div class="side"><span class="lbl">{{ p.appearances.eyebrow }}</span><p class="names">{% for n in p.appearances.names %}{{ n }}{% if not loop.last %} <i>·</i> {% endif %}{% endfor %}</p><a class="btn line" {{ linkAttrs(site.links.linkedin) }} style="justify-self:start">{{ p.appearances.linkedin_label }} ↗</a></div>
   {%- if p.appearances.photo %}
-  <figure class="p-photo"><figcaption class="vert">{{ p.appearances.photo_caption }}</figcaption><img src="{{ p.appearances.photo }}" alt="{{ p.appearances.photo_alt }}" loading="lazy"{{ p.appearances.photo | imgSize | safe }}></figure>
+  <figure class="p-photo">{% if p.appearances.photo_caption %}<figcaption class="{{ 'vert' if (p.appearances.photo_caption | length) <= 45 else 'lbl below' }}">{{ p.appearances.photo_caption }}</figcaption>{% endif %}<img src="{{ p.appearances.photo }}" alt="{{ p.appearances.photo_alt }}" loading="lazy"{{ p.appearances.photo | imgSize | safe }}></figure>
   {%- endif %}
 </div></section>

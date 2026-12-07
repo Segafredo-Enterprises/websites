@@ -1,5 +1,11 @@
 ---
 layout: layouts/sistematica.njk
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: WebPage
+sources:
+  - content/sistematica/pages/home.md
+  - content/sistematica/collaborations
+  - content/shared/roles
 eleventyComputed:
   title: ""
   description: "{{ pages.home.description | safe }}"
@@ -85,7 +91,7 @@ eleventyComputed:
 
 {%- set ab = p.about %}{% set t = p.testimonial %}
 <section id="about" class="about"><div class="wrap">
-  <div style="display:grid;gap:4px;align-content:start"><img src="{{ ab.photo }}" alt="{{ ab.photo_alt }}"{{ ab.photo | imgSize | safe }}>{% if t.quote %}<blockquote class="quote">{{ t.quote }}<cite>{{ t.author }}{% if t.organization %}, {{ t.organization }}{% endif %}</cite></blockquote>{% endif %}</div>
+  <div style="display:grid;gap:4px;align-content:start"><figure style="margin:0;display:grid;gap:8px"><img src="{{ ab.photo }}" alt="{{ ab.photo_alt }}"{{ ab.photo | imgSize | safe }}>{% if ab.photo_caption %}<figcaption class="lbl">{{ ab.photo_caption }}</figcaption>{% endif %}</figure>{% if t.quote %}<blockquote class="quote">{{ t.quote }}<cite>{{ t.author }}{% if t.organization %}, {{ t.organization }}{% endif %}</cite></blockquote>{% endif %}</div>
   <div class="t">
     <span class="lbl">{{ ab.eyebrow }}</span>
     <h2>{{ ab.name | soft | safe }}</h2>

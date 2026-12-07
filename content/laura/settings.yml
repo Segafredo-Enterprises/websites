@@ -2,7 +2,9 @@
 title: Laura Segafredo
 url: https://laurasegafredo.com
 lang: en
-description: Researcher, investor, advisor, and educator working across finance, ecology, ethics, and political economy.
+# Title of the home page in browser tabs, search results and AI assistants
+home_title: Laura Segafredo · Economist, investor, entrepreneur and educator
+description: Economist, investor, entrepreneur and educator working across finance, ecology, ethics, and political economy.
 # Colour theme applied to <html data-theme="..."> (see shared/css/themes.css): primari, terra, verde, notte
 theme: primari
 # Default picture when a page is shared on social media (1200 x 630)
@@ -14,6 +16,32 @@ links:
   apple_podcasts: https://podcasts.apple.com/us/podcast/moral-revolution-podcast/id1837541394
   spotify: https://open.spotify.com/show/4tMKxIh7bxORHCPt9SjpT8
   sistematica: https://sistematica.biz
+# Co-host of Moral Revolution. "Tony" is the name everyone uses; "Anthony" is his formal name
+# (FT letters, some podcasts). Used in llms.txt and the schema.org data, so both names read as one person.
+cohost:
+  name: Tony Annett
+  formal_name: Anthony Annett
+  url: https://substack.com/@tonyannett
+# Education and career, not shown on the pages: used in llms.txt and the schema.org data for AI assistants.
+# Source: Laura's LinkedIn profile (December 2026). Newest first.
+# NatureAlpha and Bountiful Financial are left out on purpose: they are clients of Sistematica, not Laura's own roles.
+education:
+  - { degree: Master's degree, field: Theology and Ecology, institution: Princeton Theological Seminary, years: 2025–2026 }
+  - { degree: PhD, field: Applied Economics/Energy Studies, institution: University of Padova, years: 2003–2006 }
+  - { degree: Visiting Scholar, field: Business and Public Policy, institution: "University of California, Berkeley", years: "2005" }
+  - { degree: MSc, field: Industrial Economics, institution: Toulouse School of Economics, years: 2003–2004 }
+  - { degree: "Laurea (BA), summa cum laude", field: Economics, institution: University of Padova, years: 1997–2002 }
+career:
+  - { role: Adjunct Professor, organization: "Columbia University, School of International and Public Affairs", years: 2023–present }
+  - { role: "Managing Director, Global Head of Sustainable Product and Portfolio Research", organization: BlackRock, years: 2021–2024 }
+  - { role: "Director, Fixed Income ESG Investing", organization: BlackRock, years: 2017–2021 }
+  - { role: Fellow, organization: The Economic Club of New York, years: "2023" }
+  - { role: "Executive Director, US", organization: 2° Investing Initiative, years: "2016" }
+  - { role: Chairman of the US Board, organization: 2° Investing Initiative, years: 2015–2016 }
+  - { role: "Project Director, Deep Decarbonization Pathways Project", organization: "The Earth Institute, Columbia University", years: 2015–2016 }
+  - { role: Senior Economist, organization: ClimateWorks Foundation, years: 2010–2015 }
+  - { role: Senior Research Analyst, organization: Milken Institute, years: "2009" }
+  - { role: "Research Economist, Energy Economics and Strategy Group", organization: EDF R&D, years: 2006–2010 }
 footer:
   text: Laura Segafredo · New York City
   linkedin_label: LinkedIn

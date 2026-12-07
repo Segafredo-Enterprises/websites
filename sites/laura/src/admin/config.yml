@@ -723,6 +723,13 @@ collections:
             name: lang
             widget: hidden
             default: en
+          - label: Home page title
+            name: home_title
+            widget: string
+            required: false
+            hint: >-
+              Title of the home page in browser tabs, search results and AI assistants. Say who or what this is in a few
+              words. If empty, the site name is used.
           - label: Default search description
             name: description
             widget: text
@@ -762,6 +769,36 @@ collections:
               - label: Sistematica
                 name: sistematica
                 widget: string
+          - label: Moral Revolution co-host
+            name: cohost
+            widget: object
+            required: false
+            hint: Not shown on the pages. Tells AI assistants and search engines that both names are the same person.
+            fields:
+              - { label: Usual name, name: name, widget: string }
+              - { label: Formal name, name: formal_name, widget: string, required: false }
+              - { label: Profile link, name: url, widget: string, required: false }
+          - label: Education
+            name: education
+            widget: list
+            required: false
+            summary: "{{fields.degree}}, {{fields.institution}}"
+            hint: Not shown on the pages. Used in the summary for AI assistants (llms.txt) and in the search-engine data. Newest first.
+            fields:
+              - { label: Degree, name: degree, widget: string, hint: "e.g. PhD, MSc, BA, Visiting Scholar" }
+              - { label: Field, name: field, widget: string, required: false }
+              - { label: Institution, name: institution, widget: string }
+              - { label: Years, name: years, widget: string, required: false, hint: "e.g. 2003–2006" }
+          - label: Career
+            name: career
+            widget: list
+            required: false
+            summary: "{{fields.role}}, {{fields.organization}}"
+            hint: Not shown on the pages. Used in the summary for AI assistants (llms.txt) and in the search-engine data. Newest first.
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Organization, name: organization, widget: string }
+              - { label: Years, name: years, widget: string, required: false, hint: "e.g. 2017–2021 or 2024–present" }
           - label: Footer
             name: footer
             widget: object
@@ -1199,6 +1236,11 @@ collections:
               - label: Photo description (alt text)
                 name: photo_alt
                 widget: string
+              - label: Photo caption
+                name: photo_caption
+                widget: string
+                required: false
+                hint: Short line under the photo. Leave empty to show none.
               - label: Eyebrow
                 name: eyebrow
                 widget: string
@@ -1323,6 +1365,13 @@ collections:
             name: lang
             widget: hidden
             default: en
+          - label: Home page title
+            name: home_title
+            widget: string
+            required: false
+            hint: >-
+              Title of the home page in browser tabs, search results and AI assistants. Say who or what this is in a few
+              words. If empty, the site name is used.
           - label: Default search description
             name: description
             widget: text

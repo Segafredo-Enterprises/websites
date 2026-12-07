@@ -54,7 +54,19 @@ Sveltia CMS at `https://<laura site>/admin/`, configured in `sites/laura/src/adm
 (GitHub backend on `main`, editorial workflow: every change is a draft pull request until published).
 Login uses a GitHub OAuth App registered on the laura Netlify site.
 
+## Search engines and AI assistants
+
+Built from the CMS content on every build, so they never need editing by hand:
+
+- `/robots.txt` allows every crawler, AI crawlers named explicitly (`shared/_includes/partials/robots.njk`)
+- `/llms.txt` is a plain-text summary of the site for AI assistants (`shared/_includes/partials/llms-<site>.njk`)
+- `/sitemap.xml` lists every page with the date of its last content change (from git)
+- every page has a canonical link, a description and schema.org JSON-LD (`shared/eleventy/seo.js`):
+  Laura as `Person` and Sistematica as `Organization`, with the same `@id` on both sites
+- the page types and the content files that date each page are in its front matter (`schema`, `sources`)
+
 ## Guides
 
 - [Editing guide](docs/editing-guide.md) for whoever updates the content
 - [Launch checklist](docs/launch-checklist.md) with the manual Netlify, GitHub and DNS steps
+- [AI visibility checklist](docs/ai-visibility-checklist.md): content to review and steps outside the sites

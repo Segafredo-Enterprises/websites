@@ -1,0 +1,38 @@
+{#- /llms.txt for Sistematica: a plain summary for AI assistants (https://llmstxt.org).
+    Everything comes from the CMS content, so it stays in step with the page. -#}
+{%- set h = sitePages.sistematica.home -%}
+# {{ h.hero.eyebrow | plain }}
+
+> {{ h.hero.lead }}
+
+{{ h.hero.text | plain }} {{ h.why.flair_text | plain }}
+
+- Founder: {{ h.about.name | plain }} ({{ urls.laura }}/)
+- Based in: New York
+- Contact: inquiry form at {{ "/#contact" | absUrl(site.url) }}. {{ h.contact.intro | plain }}
+
+## What we do
+{% for a in h.practice_areas %}
+### {{ a.title | plain }}
+{{ a.text | plain }}
+{% endfor %}
+## {{ h.engagements.eyebrow }}
+{% for e in h.engagements.items %}
+- {{ e }}
+{%- endfor %}
+
+## {{ h.collaborations.title | plain }}
+{% for c in collaborations %}
+- {{ c.name }} ({{ c.area }}): {{ c.description }}{% for l in c.links %} {{ l.label }}: {{ l.url }}{% if not loop.last %};{% endif %}{% endfor %}
+{%- endfor %}
+
+## Why the name
+{% for c in h.why.commitments %}
+- {{ c.title }}: {{ c.text }}
+{%- endfor %}
+
+## About the founder
+{{ h.about.bio | plain }}
+
+- Full profile: {{ urls.laura }}/about/
+- LinkedIn: {{ site.links.linkedin }}

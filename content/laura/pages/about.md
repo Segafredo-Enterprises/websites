@@ -35,6 +35,6 @@ appearances:
     - Cornell University
     - Duke University
   photo: /media/about-event.jpg
-  photo_alt: Laura greeting a guest at a conference dinner
-  photo_caption: Caption to come
+  photo_alt: Laura Segafredo shaking hands with then-Fed Chair Jerome Powell at an Economic Club of New York lunch
+  photo_caption: Lunch at the Economic Club of New York with then-Fed Chair Jerome Powell, circa 2023
 ---

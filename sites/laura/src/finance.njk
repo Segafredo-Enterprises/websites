@@ -2,6 +2,11 @@
 layout: layouts/laura-page.njk
 bodyClass: pg-c2
 permalink: /finance/
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: WebPage
+sources:
+  - content/laura/pages/finance.md
+  - content/shared/roles
 eleventyComputed:
   description: "{{ pages.finance.description | safe }}"
   title: "{{ pages.finance.title | safe }}"
@@ -29,6 +34,6 @@ eleventyComputed:
 <section class="wrap p-sec"><div class="p-two p-with-photo">
   <div class="side" style="gap:28px"><h2 class="p-h2">{{ p.boards_heading | soft | safe }}</h2>{{ roleCards("Boards & other initiatives") }}</div>
   {%- if p.boards_photo %}
-  <figure class="p-photo"><figcaption class="vert">{{ p.boards_photo_caption }}</figcaption><img src="{{ p.boards_photo }}" alt="{{ p.boards_photo_alt }}" loading="lazy"{{ p.boards_photo | imgSize | safe }}></figure>
+  <figure class="p-photo">{% if p.boards_photo_caption %}<figcaption class="{{ 'vert' if (p.boards_photo_caption | length) <= 45 else 'lbl below' }}">{{ p.boards_photo_caption }}</figcaption>{% endif %}<img src="{{ p.boards_photo }}" alt="{{ p.boards_photo_alt }}" loading="lazy"{{ p.boards_photo | imgSize | safe }}></figure>
   {%- endif %}
 </div></section>

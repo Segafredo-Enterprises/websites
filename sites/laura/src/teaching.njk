@@ -2,6 +2,10 @@
 layout: layouts/laura-page.njk
 bodyClass: pg-c1
 permalink: /teaching/
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: WebPage
+sources:
+  - content/laura/pages/teaching.md
 eleventyComputed:
   description: "{{ pages.teaching.description | safe }}"
   title: "{{ pages.teaching.title | safe }}"

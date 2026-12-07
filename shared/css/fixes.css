@@ -132,4 +132,6 @@ form>*,.f>*{min-width:0}
 /* Inner pages: a captioned photo beside a text block. On small screens it follows the text. */
 .p-photo{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;align-self:end;max-width:520px}
 .p-photo img{display:block;width:100%;height:auto}
+/* A caption too long to run up the side of the photo (over 45 characters) sits under it instead. */
+.p-photo .below{grid-column:1/-1;order:2;margin:0}
 @media (min-width:1001px){.p-with-photo{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}}

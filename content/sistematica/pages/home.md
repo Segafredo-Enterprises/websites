@@ -68,12 +68,13 @@ collaborations:
   eyebrow: Rigor, ecological intelligence, and moral clarity in finance
   title: Selected collabo&shy;rations
 testimonial:
-  quote: "“A short client quotation goes here: one or two sentences about the clarity and rigor of the work.”"
-  author: Client name
-  organization: organization · placeholder
+  quote: ""
+  author: ""
+  organization: ""
 about:
   photo: /media/nasdaq.jpg
-  photo_alt: Laura speaking at the Economic Club of New York at Nasdaq
+  photo_alt: Laura Segafredo speaking at the Economic Club of New York at Nasdaq
+  photo_caption: Ringing the bell at Nasdaq
   eyebrow: About
   name: Laura Segafredo, PhD
   title_line: Economist, climate-finance leader, researcher, and educator.

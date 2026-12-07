@@ -1,12 +1,17 @@
-{#- Search and social-sharing tags. Page title/description come from the CMS, with site defaults. -#}
+{#- Search, social-sharing and AI-assistant tags. Page title/description come from the CMS, with site defaults.
+    The home page uses site.home_title, a descriptive title for search results and AI assistants. -#}
 {%- set desc = description or site.description -%}
-{%- set fullTitle = (title + " · " + site.title) if title else site.title -%}
+{%- set fullTitle = (title + " · " + site.title) if title else (site.home_title or site.title) -%}
 {%- set pageUrl = page.url | absUrl(site.url) -%}
 {%- set shareImage = site.share_image | absUrl(site.url) -%}
+{%- set lastmod = [page.inputPath].concat(sources or []) | lastModified -%}
+<title>{{ fullTitle }}</title>
 {% if desc %}<meta name="description" content="{{ desc }}">
-{% endif %}{% if noindex %}<meta name="robots" content="noindex">
+{% endif %}<meta name="author" content="Laura Segafredo">
+{% if noindex %}<meta name="robots" content="noindex">
 {% else %}<link rel="canonical" href="{{ pageUrl }}">
 <meta property="og:url" content="{{ pageUrl }}">
+<script type="application/ld+json">{{ { site: site, page: page, fullTitle: fullTitle, description: desc, lastmod: lastmod, schema: schema, speaking: speaking, substack: substack } | structuredData | safe }}</script>
 {% endif %}<meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ fullTitle }}">
@@ -17,3 +22,5 @@
 <meta property="og:image:alt" content="{{ site.title }}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{% if site.id == "sistematica" %}<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+{% endif %}

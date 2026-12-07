@@ -6,7 +6,7 @@ hero:
   title_lines: [Teaching &, Research]
   intro: My teaching focuses on the practice of sustainable finance, drawing on my experience helping to develop the field within capital markets.
   photo: /media/teaching.jpg
-  photo_alt: Laura speaking outdoors by a lake
+  photo_alt: Laura Segafredo speaking outdoors by a lake
   photo_caption: Teaching and preaching with the Earth
 columbia:
   eyebrow: School of International and Public Affairs, Columbia University
@@ -23,7 +23,7 @@ research:
     - Degrowth, regenerative economics, and institutional transformation
 land:
   photo: /media/farminary.jpg
-  photo_alt: Laura working a garden bed at the Farminary
+  photo_alt: Laura Segafredo working a garden bed at the Farminary
   photo_caption: At the Farminary, Princeton
   eyebrow: Land, learning & regeneration
   title: What working the soil teaches

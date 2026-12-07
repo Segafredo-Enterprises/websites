@@ -1,5 +1,11 @@
 ---
 layout: layouts/laura.njk
+# schema.org type of the page, and the content files whose last change dates it (sitemap, JSON-LD)
+schema: ProfilePage
+sources:
+  - content/laura/pages/home.md
+  - content/laura/speaking
+  - sites/laura/src/_data/substack.json
 eleventyComputed:
   description: "{{ pages.home.description | safe }}"
   title: ""
