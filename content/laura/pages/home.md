@@ -40,7 +40,7 @@ areas:
     link_url: /speaking/
 moral_revolution:
   title_lines: [Moral, Revo&shy;, lution]
-  photo: /media/podcast.jpg
+  photo: /media/moral-revolution-riverside.jpg
   photo_alt: Laura Segafredo and Tony Annett recording the Moral Revolution podcast
   eyebrow: Writing & podcast · with Tony Annett
   text: A writing and conversation project that brings theology, ethics, political economy, ecology, and social justice into conversation, as shared resources for imagining a more just world in which humanity and the rest of creation can flourish.
