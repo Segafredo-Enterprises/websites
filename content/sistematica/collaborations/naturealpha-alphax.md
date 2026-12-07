@@ -5,7 +5,7 @@ description: Research and advisory collaboration supporting the development of a
 links:
   - { label: NatureAlpha, url: "https://www.naturealpha.ai/" }
   - { label: alphaX, url: "https://alphax.ai/" }
-image: /media/finance-climate.jpg
+image: /media/finance-climate-v2.jpg
 image_alt: Laura Segafredo presenting research on ecosystem degradation
 image_position: 50% 30%
 order: 1
