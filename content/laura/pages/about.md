@@ -5,9 +5,9 @@ hero:
   kicker: About · New York City
   title_lines: [About, Laura]
   intro: I am a researcher, advisor, educator, and writer whose work explores the moral and institutional foundations of economic life.
-  photo: /media/headshot-princeton.jpg
-  photo_alt: Laura Segafredo at Princeton Theological Seminary
-  photo_caption: Princeton Theological Seminary
+  photo: /media/laura-greentech-nyc.jpg
+  photo_alt: Laura Segafredo speaking on stage at Greentech Festival NYC
+  photo_caption: Greentech Festival NYC
 who:
   eyebrow: Who I am
   opening_line: What is economic life for?
