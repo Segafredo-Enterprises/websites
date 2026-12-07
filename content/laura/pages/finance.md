@@ -5,7 +5,7 @@ hero:
   kicker: Finance & climate
   title_lines: [Finance &, Climate]
   intro: Finance is never merely technical. Its categories, incentives, time horizons, and assumptions shape which futures are made investable, and which communities, ecosystems, and forms of value remain overlooked.
-  photo: /media/finance-climate.jpg
+  photo: /media/finance-climate-v2.jpg
   photo_alt: Laura Segafredo presenting research on ecosystem degradation
   photo_caption: Presenting at the NY Stock Exchange
 work:

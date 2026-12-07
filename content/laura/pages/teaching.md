@@ -5,7 +5,7 @@ hero:
   kicker: Columbia SIPA · research
   title_lines: [Teaching &, Research]
   intro: My teaching focuses on the practice of sustainable finance, drawing on my experience helping to develop the field within capital markets.
-  photo: /media/teaching.jpg
+  photo: /media/teaching-v2.jpg
   photo_alt: Laura Segafredo speaking outdoors by a lake
   photo_caption: Teaching and preaching with the Earth
 columbia:

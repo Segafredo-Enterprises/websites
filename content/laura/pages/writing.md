@@ -5,9 +5,9 @@ hero:
   kicker: Writing & podcast · with Tony Annett
   title_lines: [Moral, Revo&shy;lution]
   intro: A writing and conversation project that gives oxygen to ideas, institutions, and moral horizons capable of reshaping social and economic life for the better.
-  photo: /media/podcast.jpg
+  photo: /media/moral-revolution-riverside-hero.jpg
   photo_alt: Laura Segafredo and Tony Annett recording the Moral Revolution podcast
-  photo_caption: Recording the podcast
+  photo_caption: In Dialogue
 project:
   eyebrow: The project
   substack_label: Read on Substack
