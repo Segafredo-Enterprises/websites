@@ -742,6 +742,18 @@ collections:
                 value: primari
               - label: Verde (greens)
                 value: verde
+          - label: Dark theme
+            name: theme_dark
+            widget: select
+            required: false
+            hint: Used when the visitor's computer or phone is set to dark mode.
+            options:
+              - label: Notte (dark, red, green, blue, yellow)
+                value: notte
+              - label: Notte verde (dark greens)
+                value: notte-verde
+              - label: None (always light)
+                value: none
           - label: Social sharing image
             name: share_image
             widget: image
@@ -1383,6 +1395,18 @@ collections:
                 value: primari
               - label: Verde (greens)
                 value: verde
+          - label: Dark theme
+            name: theme_dark
+            widget: select
+            required: false
+            hint: Used when the visitor's computer or phone is set to dark mode.
+            options:
+              - label: Notte (dark, red, green, blue, yellow)
+                value: notte
+              - label: Notte verde (dark greens)
+                value: notte-verde
+              - label: None (always light)
+                value: none
           - label: Social sharing image
             name: share_image
             widget: image

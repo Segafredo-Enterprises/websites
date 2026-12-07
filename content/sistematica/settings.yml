@@ -7,6 +7,8 @@ home_title: Sistematica Research & Advisory · Independent research and advisory
 description: Independent research and advisory at the intersection of finance, social and ecological systems, and long-term value creation.
 # Colour theme applied to <html data-theme="..."> (see shared/css/themes.css): primari, terra, verde, notte
 theme: verde
+# Colour theme used when the visitor's device is in dark mode: notte, notte-verde, or none (always light)
+theme_dark: notte-verde
 # Default picture when a page is shared on social media (1200 x 630)
 share_image: /media/share-sistematica.png
 links:
