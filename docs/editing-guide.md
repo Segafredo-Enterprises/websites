@@ -7,7 +7,7 @@ This guide explains how to update laurasegafredo.com and sistematica.biz. You ed
 1. Go to **https://laurasegafredo.com/admin/**.
 2. Click **Sign In with GitHub** and approve the request the first time.
 
-You need a GitHub account with write access to the `sistematicabiz/websites` repository.
+You need a GitHub account with write access to the `Segafredo-Enterprises/websites` repository.
 
 ## How publishing works
 

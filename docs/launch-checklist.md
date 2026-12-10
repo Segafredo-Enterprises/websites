@@ -4,7 +4,7 @@ Follow these steps in order. Everything else is already in the repository.
 
 ## 1. Netlify sites
 
-Create two sites with **Add new project > Import an existing project > GitHub > `sistematicabiz/websites`**, branch `main`.
+Create two sites with **Add new project > Import an existing project > GitHub > `Segafredo-Enterprises/websites`**, branch `main`.
 
 | Setting | Laura | Sistematica |
 |---|---|---|
@@ -15,13 +15,16 @@ Create two sites with **Add new project > Import an existing project > GitHub > 
 
 - [ ] Create the Laura site.
 - [ ] Create the Sistematica site.
+- [ ] If GitHub asks, install the Netlify app on the `Segafredo-Enterprises` organization with access to `websites`. Sites created before the repository moved keep working only if that app can see it there: check **Project configuration > Build & deploy > Continuous deployment > Repository**.
 - [ ] If the import screen has no Package directory field, set it in **Project configuration > Developer settings > Continuous deployment > Build settings > Configure**, then redeploy.
 - [ ] Check that each deploy log runs the right `npm run build:...` command.
 - [ ] Open both `*.netlify.app` addresses and click through every page.
 
 ## 2. CMS login
 
-- [ ] In GitHub, open **Settings > Developer settings > OAuth Apps > New OAuth App**.
+The repository belongs to the `Segafredo-Enterprises` organization, and new organizations block OAuth Apps they have not approved. Without approval the CMS login succeeds but the repository looks empty or read-only.
+
+- [ ] In GitHub, open the organization's **Settings > Developer settings > OAuth Apps > New OAuth App**, so the app belongs to the organization and needs no approval. If the app was already created under a personal account, an organization owner approves it instead in **Settings > Third-party access > OAuth application policy**.
   - Homepage URL: `https://laurasegafredo.com`
   - Authorization callback URL: `https://api.netlify.com/auth/done`
 - [ ] Copy the Client ID, generate a Client Secret and copy it. It is shown only once.
@@ -66,7 +69,7 @@ Lower the DNS TTL a day ahead if the domains are already in use, and note the cu
 
 ## 6. Laura's access
 
-- [ ] Add Laura to `sistematicabiz/websites` with the **Write** role. Read-only accounts cannot sign in to the CMS.
+- [ ] Add Laura to `Segafredo-Enterprises/websites` with the **Write** role. Read-only accounts cannot sign in to the CMS.
 - [ ] Laura accepts the invitation and signs in at `https://laurasegafredo.com/admin/`.
 - [ ] Share `docs/editing-guide.md` with Laura.
 
