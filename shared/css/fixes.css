@@ -25,6 +25,8 @@
 /* The "at" in Sistematica: a darker green for small text on light backgrounds,
    the text colour on coloured fields (where green could vanish). */
 [data-theme="primari"],[data-theme="verde"]{--at:#007A3C}
+/* Dark themes: a light green "at", and dark owl pupils on the yellow eyes. */
+[data-theme^="notte"]{--at:#3DDC84;--pupil:#101612}
 .brand .p{color:var(--at,var(--c2))}
 footer{--at:var(--c2)}
 .col,.why,a.row:hover,.pi:hover{--at:currentColor}

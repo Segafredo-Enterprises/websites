@@ -1,10 +1,14 @@
 {#- Base layout shared by every site.
     Site layouts (layouts/laura.njk, layouts/sistematica.njk) extend this and fill the blocks.
-    The colour theme is fixed per site by content/<site>/settings.yml (no public switcher). -#}
+    The colour theme is set per site by content/<site>/settings.yml (no public switcher):
+    "theme" is the light theme, "theme_dark" the one used when the visitor's device is in dark mode. -#}
 <!doctype html>
-<html lang="{{ site.lang or 'en' }}" data-site="{{ site.id }}" data-theme="{{ site.theme }}">
+<html lang="{{ site.lang or 'en' }}" data-site="{{ site.id }}" data-theme="{{ site.theme }}"{% if site.theme_dark and site.theme_dark != "none" %} data-theme-dark="{{ site.theme_dark }}"{% endif %}>
 <head>
 <meta charset="utf-8">
+{#- Follow the device's light/dark setting (Windows, macOS, iOS, Android), also when it changes while the page is open.
+    Runs before the stylesheets, so a dark page never flashes white. -#}
+<script>(function(r){var l=r.dataset.theme,d=r.dataset.themeDark,m=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");if(!d||!m)return;function s(){r.dataset.theme=m.matches?d:l}s();m.addEventListener?m.addEventListener("change",s):m.addListener(s)})(document.documentElement)</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 {% include "partials/seo.njk" %}
 <link rel="preload" href="/fonts/archivo-latin-normal.v1.woff2" as="font" type="font/woff2" crossorigin>

@@ -3,7 +3,8 @@
    ink / on-ink         main text, and text on ink-coloured blocks (buttons, footer)
    c1..c4 / on-c1..c4   the four colour fields and the text that sits on each
    accent-c1..c3        the giant display type set on c1 (contact), c2 (why), c3 (Moral Revolution)
-   Laura's site defaults to "primari", Sistematica to "verde"; visitors can switch at runtime. */
+   Laura's site defaults to "primari", Sistematica to "verde". When the visitor's device is in dark mode,
+   a script in base.njk switches to the site's dark theme: "notte" for Laura, "notte-verde" for Sistematica. */
 :root,[data-theme="primari"]{
   --bg:#FFFFFF; --surface:#FFFFFF; --off:#EEEDEA; --soft:#EEEDEA; --ink:#111111; --on-ink:#FFFFFF;
   --c1:#E1251B; --on-c1:#FFFFFF; --c2:#00A651; --on-c2:#111111;
@@ -30,5 +31,12 @@
   --c1:#A3231F; --on-c1:#F6EFE3; --c2:#1E6B48; --on-c2:#F1F6EF;
   --c3:#2338A8; --on-c3:#F3F1FA; --c4:#E0A526; --on-c4:#141414;
   --accent-c1:#F6EFE3; --accent-c2:#E0A526; --accent-c3:#EFE9DC;
+  color-scheme:dark;
+}
+[data-theme="notte-verde"]{
+  --bg:#101612; --surface:#18201B; --off:#141B16; --soft:#1C2820; --ink:#E8EFE6; --on-ink:#101612;
+  --c1:#0E5A3B; --on-c1:#F1F6EF; --c2:#2FBF71; --on-c2:#04210F;
+  --c3:#1F6B6B; --on-c3:#F1F6EF; --c4:#E8C024; --on-c4:#101612;
+  --accent-c1:#FFD200; --accent-c2:#F1F6EF; --accent-c3:#D7F0E0;
   color-scheme:dark;
 }
