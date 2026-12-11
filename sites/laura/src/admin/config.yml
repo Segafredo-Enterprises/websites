@@ -142,7 +142,7 @@ collections:
               - label: Latest episode label
                 name: latest_label
                 widget: string
-                hint: Shown before the newest podcast episode, which is added automatically from Substack.
+                hint: Shown before the newest podcast episode, which is loaded from Substack with npm run update:substack.
           - label: Land & Oikos Lab block
             name: land
             widget: object
@@ -397,7 +397,7 @@ collections:
           - label: Latest from Substack
             name: substack
             widget: object
-            hint: The posts are loaded automatically from Substack every day.
+            hint: The posts are loaded from Substack with npm run update:substack (see the editing guide).
             fields:
               - label: Heading
                 name: title

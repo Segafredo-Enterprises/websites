@@ -72,7 +72,24 @@ The same **Settings** entries hold the social links, the footer text, the defaul
 
 ## The Substack list
 
-The site checks Substack once a day. When there is a new post, GitHub opens a pull request called "Update latest Substack posts". The new post appears on the site, in "Latest from Substack" and on the home page, once that pull request is merged.
+"Latest from Substack" and the newest episode on the home page are not updated by themselves. After a new post or episode, update them from your computer with one command. It takes about a minute.
+
+**Once, the first time** (Luca can help with this):
+
+1. Install [Node.js 22](https://nodejs.org/) and [GitHub Desktop](https://desktop.github.com/), and sign in to GitHub Desktop with your GitHub account.
+2. In GitHub Desktop, choose **File > Clone repository** and clone `Segafredo-Enterprises/websites`.
+3. Open the Terminal app in that folder (in GitHub Desktop: **Repository > Open in Terminal**) and type `npm install`, then press Return.
+
+**After each new post:**
+
+1. In GitHub Desktop, open the `websites` repository and choose **Repository > Open in Terminal**.
+2. Type `npm run update:substack` and press Return.
+3. Read the last line:
+   - "Published": the new posts appear on the site within a few minutes.
+   - "No new posts": the site is already up to date.
+   - Anything else: nothing was changed. Send the message to Luca.
+
+The command only changes the Substack list. Your drafts in the editor are not affected.
 
 ## If something looks wrong
 

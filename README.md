@@ -39,7 +39,8 @@ npm run dev:laura          # http://localhost:8080
 npm run dev:sistematica    # http://localhost:8081
 npm run build              # both sites
 npm run check:cms          # compare the CMS config with the content files
-npm run fetch:substack     # refresh the latest posts on Writing & Podcast
+npm run fetch:substack     # refresh the latest posts on Writing & Podcast (no commit)
+npm run update:substack    # refresh them and publish to main (run locally: Substack blocks GitHub)
 ```
 
 ## Deploy (Netlify)

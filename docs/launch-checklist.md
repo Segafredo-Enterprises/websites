@@ -43,17 +43,15 @@ The repository belongs to the `Segafredo-Enterprises` organization, and new orga
 
 **Spam:** both forms have a hidden honeypot field (`company-website`), and Netlify also filters submissions automatically. Check the **Spam** tab under Forms now and then, since real messages are occasionally caught. If spam becomes a problem, turn on reCAPTCHA for the form.
 
-## 4. Daily Substack update
+## 4. Substack update
 
-No build hook or secret is needed. A GitHub Action checks the feed every day. When the latest posts change it opens one pull request, **Update latest Substack posts**. Merging it publishes Laura's site.
+Substack refuses requests from GitHub's servers, so there is no automatic update. Laura refreshes the list from her computer with `npm run update:substack`, which commits the new posts to `main` and so publishes her site (see "The Substack list" in the editing guide).
 
-- [ ] In GitHub, open **Settings > Actions > General > Workflow permissions**, choose **Read and write permissions** and tick **Allow GitHub Actions to create and approve pull requests**.
-- [ ] In the **Actions** tab, run **Update Substack posts** by hand. With no new posts it should end with "nothing to publish".
-- [ ] After the next new post, check that the pull request appears, merge it, and check that Laura's site is published.
+- [ ] Set up Laura's computer as described in the editing guide (Node.js 22, GitHub Desktop, clone, `npm install`).
+- [ ] Run `npm run update:substack` once with her. With no new posts it ends with "No new posts: nothing to publish."
+- [ ] If `main` gets branch protection, allow Laura to push to it, or the command cannot publish.
 
-**Netlify credits:** the Free plan has 300 credits a month and each published deploy uses 15, so about 20 publishes a month, including every **Publish** from the CMS. Check the usage in Netlify in the first weeks. If credits run out, the sites go offline until the next month.
-
-GitHub pauses scheduled workflows after 60 days without repository activity on public repositories. If the list stops updating, re-enable the workflow in the Actions tab.
+**Netlify credits:** the Free plan has 300 credits a month and each published deploy uses 15, so about 20 publishes a month, including every **Publish** from the CMS and every Substack update. Check the usage in Netlify in the first weeks. If credits run out, the sites go offline until the next month.
 
 ## 5. Domains and HTTPS
 

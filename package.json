@@ -13,7 +13,8 @@
     "build:sistematica": "eleventy --config=sites/sistematica/eleventy.config.js",
     "build": "npm run build:laura && npm run build:sistematica",
     "check:cms": "node scripts/check-cms.mjs",
-    "fetch:substack": "node scripts/fetch-substack.mjs"
+    "fetch:substack": "node scripts/fetch-substack.mjs",
+    "update:substack": "bash scripts/update-substack.sh"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
