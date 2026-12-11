@@ -133,6 +133,23 @@ export function configureSite(eleventyConfig, site) {
   const statusPage = (key) => `{% set s = pages["${key}"] %}{% include "partials/status-page.njk" %}`;
   eleventyConfig.addTemplate("404.njk", statusPage("not-found"), utilityPage("/404.html", "not-found"));
   eleventyConfig.addTemplate("thanks.njk", statusPage("thanks"), utilityPage("/thanks/", "thanks"));
+  // Legal notice and privacy policy: same template on every site, text from content/<site>/pages/
+  const legalPage = (key) => `{% set s = pages["${key}"] %}{% include "partials/legal-page.njk" %}`;
+  for (const [key, permalink] of [["legal", "/legal/"], ["privacy", "/privacy/"]]) {
+    if (!fs.existsSync(`${contentDir}/pages/${key}.md`)) continue;
+    eleventyConfig.addTemplate(`${key}.njk`, legalPage(key), {
+      layout: `layouts/${site}.njk`,
+      permalink,
+      styles: ["pages.css"],
+      bodyClass: "pg-off",
+      schema: "WebPage",
+      sources: [`${contentDir}/pages/${key}.md`],
+      eleventyComputed: {
+        title: (d) => d.pages[key].title,
+        description: (d) => d.pages[key].description,
+      },
+    });
+  }
   eleventyConfig.addTemplate("sitemap.njk", `{% include "partials/sitemap.njk" %}`, {
     permalink: "/sitemap.xml",
     eleventyExcludeFromCollections: true,

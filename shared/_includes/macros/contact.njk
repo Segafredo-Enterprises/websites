@@ -22,6 +22,9 @@
     {%- endif %}
     <div class="f full"><label for="{{ p }}-msg">{{ o.messageLabel or "Message" }} (required)</label><textarea id="{{ p }}-msg" name="message" required></textarea></div>
     <div><button class="btn" type="submit">{{ o.submitLabel or "Send" }}</button></div>
+    {%- if site.footer.form_note %}
+    <div class="f full form-note">{{ site.footer.form_note | md | safe }}</div>
+    {%- endif %}
   </form>
 </div></section>
 {% endmacro %}

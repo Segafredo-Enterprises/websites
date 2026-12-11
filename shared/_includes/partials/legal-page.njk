@@ -1,0 +1,6 @@
+{#- Legal notice and privacy policy (variable: s, from content/<site>/pages/legal.md or privacy.md).
+    Text is Markdown, edited in the CMS (Pages > Legal notice / Privacy and cookies). -#}
+<section class="wrap p-sec legal"><div class="p-two">
+  <div class="side"><span class="lbl">{{ s.eyebrow }}</span><h1 class="p-h2">{{ s.heading | soft | safe }}</h1>{% if s.updated %}<p class="upd">Last updated: {{ s.updated }}</p>{% endif %}</div>
+  <div class="main">{{ s.body | md | safe }}</div>
+</div></section>

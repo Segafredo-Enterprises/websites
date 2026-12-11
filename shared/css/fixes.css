@@ -137,3 +137,7 @@ form>*,.f>*{min-width:0}
 /* A caption too long to run up the side of the photo (over 45 characters) sits under it instead. */
 .p-photo .below{grid-column:1/-1;order:2;margin:0}
 @media (min-width:1001px){.p-with-photo{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}}
+
+/* privacy line under the contact forms */
+.form-note p{font-size:0.875rem;max-width:60ch}
+.form-note a{text-decoration:underline;text-underline-offset:3px}

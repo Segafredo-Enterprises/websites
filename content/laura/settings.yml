@@ -48,6 +48,10 @@ footer:
   text: Laura Segafredo · New York City
   linkedin_label: LinkedIn
   sistematica_label: Advisory at Sistematica
+  legal_label: Legal notice
+  privacy_label: Privacy
+  # Short line under the contact form (Markdown)
+  form_note: "Your details are used only to reply to your message. See the [privacy policy](/privacy/)."
 # Band at the bottom of every inner page
 endband:
   title: "Talks, interviews,\ncollaborations"
