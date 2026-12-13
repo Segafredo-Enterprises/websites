@@ -102,3 +102,11 @@ a.row:hover{background:var(--pc);color:var(--on-pc)}
   .num li{grid-template-columns:52px 1fr;padding:14px 16px}
 }
 .landf figure{align-content:start}
+
+/* legal notice and privacy policy: long running text */
+.legal .side .upd{font-size:0.9375rem}
+.legal .main{font-size:1.0625rem}
+.legal .main h2{font-size:clamp(1.75rem,2.6vw,2.5rem);margin-top:22px}
+.legal .main h3{font-size:clamp(1.25rem,1.8vw,1.625rem);margin-top:10px}
+.legal .main ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.legal .main a{text-decoration:underline;text-underline-offset:3px}

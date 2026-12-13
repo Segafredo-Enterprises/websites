@@ -24,3 +24,7 @@ nav:
 footer:
   text: © Sistematica Research & Advisory · New York
   laura_label: Writing, teaching and public work at laurasegafredo.com
+  legal_label: Legal notice
+  privacy_label: Privacy
+  # Short line under the contact form (Markdown)
+  form_note: "Your details are used only to reply to your message. See the [privacy policy](/privacy/)."

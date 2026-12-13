@@ -703,6 +703,56 @@ collections:
             name: button_label
             widget: string
         preview_path: thanks/
+      - name: legal
+        label: Legal notice and terms of use
+        file: content/laura/pages/legal.md
+        fields:
+          - label: Page title (browser tab)
+            name: title
+            widget: string
+          - label: Search description
+            name: description
+            widget: text
+          - label: Eyebrow
+            name: eyebrow
+            widget: string
+          - label: Heading
+            name: heading
+            widget: string
+          - label: Last updated
+            name: updated
+            widget: string
+            hint: Shown under the heading, e.g. "December 2026". Change it whenever the text changes.
+          - label: Text
+            name: body
+            widget: markdown
+            hint: Template text, not legal advice. Have it checked before relying on it.
+        preview_path: legal/
+      - name: privacy
+        label: Privacy and cookie policy
+        file: content/laura/pages/privacy.md
+        fields:
+          - label: Page title (browser tab)
+            name: title
+            widget: string
+          - label: Search description
+            name: description
+            widget: text
+          - label: Eyebrow
+            name: eyebrow
+            widget: string
+          - label: Heading
+            name: heading
+            widget: string
+          - label: Last updated
+            name: updated
+            widget: string
+            hint: Shown under the heading, e.g. "December 2026". Change it whenever the text changes.
+          - label: Text
+            name: body
+            widget: markdown
+            hint: Template text, not legal advice. Have it checked before relying on it.
+        preview_path: privacy/
   - name: laura_settings
     label: Settings (Laura)
     editor:
@@ -824,6 +874,17 @@ collections:
               - label: Sistematica link text
                 name: sistematica_label
                 widget: string
+              - label: Legal notice link text
+                name: legal_label
+                widget: string
+              - label: Privacy link text
+                name: privacy_label
+                widget: string
+              - label: Note under the contact form
+                name: form_note
+                widget: string
+                required: false
+                hint: Markdown. Links to the privacy policy.
           - label: "\"Get in touch\" band (bottom of inner pages)"
             name: endband
             widget: object
@@ -1357,6 +1418,56 @@ collections:
             name: button_label
             widget: string
         preview_path: thanks/
+      - name: legal
+        label: Legal notice and terms of use
+        file: content/sistematica/pages/legal.md
+        fields:
+          - label: Page title (browser tab)
+            name: title
+            widget: string
+          - label: Search description
+            name: description
+            widget: text
+          - label: Eyebrow
+            name: eyebrow
+            widget: string
+          - label: Heading
+            name: heading
+            widget: string
+          - label: Last updated
+            name: updated
+            widget: string
+            hint: Shown under the heading, e.g. "December 2026". Change it whenever the text changes.
+          - label: Text
+            name: body
+            widget: markdown
+            hint: Template text, not legal advice. Have it checked before relying on it.
+        preview_path: legal/
+      - name: privacy
+        label: Privacy and cookie policy
+        file: content/sistematica/pages/privacy.md
+        fields:
+          - label: Page title (browser tab)
+            name: title
+            widget: string
+          - label: Search description
+            name: description
+            widget: text
+          - label: Eyebrow
+            name: eyebrow
+            widget: string
+          - label: Heading
+            name: heading
+            widget: string
+          - label: Last updated
+            name: updated
+            widget: string
+            hint: Shown under the heading, e.g. "December 2026". Change it whenever the text changes.
+          - label: Text
+            name: body
+            widget: markdown
+            hint: Template text, not legal advice. Have it checked before relying on it.
+        preview_path: privacy/
   - name: sistematica_settings
     label: Settings (Sistematica)
     editor:
@@ -1445,6 +1556,17 @@ collections:
               - label: laurasegafredo.com link text
                 name: laura_label
                 widget: string
+              - label: Legal notice link text
+                name: legal_label
+                widget: string
+              - label: Privacy link text
+                name: privacy_label
+                widget: string
+              - label: Note under the contact form
+                name: form_note
+                widget: string
+                required: false
+                hint: Markdown. Links to the privacy policy.
   - name: collaborations
     label: Sistematica · Collaborations
     label_singular: Collaboration
