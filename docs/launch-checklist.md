@@ -40,8 +40,9 @@ The repository belongs to the `Segafredo-Enterprises` organization, and new orga
 - [ ] Check that the forms appear as `contact-laura` and `contact-sistematica`.
 - [ ] Add an email notification to the contact address on each site (Sistematica: `sistematicabiz@gmail.com`; Laura: to be created): **Project configuration > Notifications > Emails and webhooks > Form submission notifications**.
 - [ ] Send a test message from each site. It should land on the thank-you page and reach the inbox.
+- [ ] Monthly clean-up: the privacy policies say messages are deleted from Netlify every month. Create a Netlify personal access token (**User settings > Applications > Personal access tokens**) and save it in GitHub as the repository secret `NETLIFY_AUTH_TOKEN` (**Settings > Secrets and variables > Actions**). The workflow *Delete old contact-form messages on Netlify* then runs on the 1st of each month; run it once by hand from the **Actions** tab to check it. To preview locally: `NETLIFY_AUTH_TOKEN=... npm run clean:forms -- --dry-run`.
 
-**Spam:** both forms have a hidden honeypot field (`company-website`), and Netlify also filters submissions automatically. Check the **Spam** tab under Forms now and then, since real messages are occasionally caught. If spam becomes a problem, turn on reCAPTCHA for the form.
+**Spam:** both forms have a hidden honeypot field (`company-website`), and Netlify also filters submissions automatically. Check the **Spam** tab under Forms now and then, since real messages are occasionally caught (spam gets no email, and the monthly clean-up deletes it after 30 days). If spam becomes a problem, turn on reCAPTCHA for the form.
 
 ## 4. Daily Substack update
 

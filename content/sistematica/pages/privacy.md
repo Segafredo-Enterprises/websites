@@ -3,17 +3,17 @@ title: Privacy and cookie policy
 description: How sistematica.biz handles personal data from the contact form, and why the site uses no cookies.
 eyebrow: Legal
 heading: Privacy
-updated: "[TO COMPLETE: date of publication, e.g. December 2026]"
+updated: December 2026
 ---
 ## Who is responsible for your data
 
-[TO COMPLETE: full legal name of the business], [TO COMPLETE: registered address] ("Sistematica", "we") decides how the personal data collected through this website is used. For any question about your data, write to [TO COMPLETE: contact email address].
+Sistematica Research and Advisory, LLC, a company registered in New Jersey, United States ("Sistematica", "we"), decides how the personal data collected through this website is used. For any question about your data, write to [sistematicabiz@gmail.com](mailto:sistematicabiz@gmail.com).
 
 ## What we collect and why
 
 **Contact form.** When you write to us, we receive your name, your email address, your message and, if you fill them in, your organization and your timeline. We use them only to reply to you and, if you ask, to discuss or prepare an engagement. For visitors in the European Union, the European Economic Area and the United Kingdom, the legal basis is the steps you ask us to take before a possible contract (Article 6(1)(b) GDPR) and our legitimate interest in answering messages (Article 6(1)(f) GDPR). The name, email and message are needed to reply; the other fields are optional.
 
-**Technical data.** Our hosting provider, Netlify, receives the technical data that every browser sends when it opens a web page, such as your IP address, the browser type, the page requested and the time. This data is used to deliver the website and to protect it from abuse, which is our legitimate interest. [TO CONFIRM: Netlify Analytics is not enabled on this site.]
+**Technical data.** Our hosting provider, Netlify, receives the technical data that every browser sends when it opens a web page, such as your IP address, the browser type, the page requested and the time. This data is used to deliver the website and to protect it from abuse, which is our legitimate interest.
 
 We do not use analytics, advertising or social media tracking tools. Fonts and images are served from our own website, so opening a page does not send your data to Google Fonts or similar services.
 
@@ -30,11 +30,11 @@ Sistematica is based in the United States, and so are the providers above. If yo
 
 ## How long we keep it
 
-We keep messages for as long as we need them to handle your request and any engagement that follows, and then for no more than [TO CONFIRM: 24 months]. Form submissions are removed from Netlify once they have reached our mailbox [TO CONFIRM]. Technical logs are kept by Netlify for a short period, according to its own policy.
+Form submissions are deleted from Netlify every month, once they have reached our mailbox. We keep the copy in our mailbox only for as long as we need it to handle your request and any engagement that follows. Technical logs are kept by Netlify for a short period, according to its own policy.
 
 ## Your rights
 
-You can ask us to access, correct or delete your data, to restrict or object to its use, and to receive it in a portable format. Write to [TO COMPLETE: contact email address]. We will reply within one month. If you are in the European Union, the European Economic Area or the United Kingdom, you can also complain to your data protection authority (in Italy, the Garante per la protezione dei dati personali).
+You can ask us to access, correct or delete your data, to restrict or object to its use, and to receive it in a portable format. Write to [sistematicabiz@gmail.com](mailto:sistematicabiz@gmail.com). We will reply within one month. If you are in the European Union, the European Economic Area or the United Kingdom, you can also complain to your data protection authority (in Italy, the Garante per la protezione dei dati personali).
 
 ## Cookies
 

@@ -3,17 +3,15 @@ title: Legal notice and terms of use
 description: Who operates sistematica.biz, and the terms that apply when you use this website.
 eyebrow: Legal
 heading: Legal notice
-updated: "[TO COMPLETE: date of publication, e.g. December 2026]"
+updated: December 2026
 ---
 ## Who operates this website
 
 This website, sistematica.biz, is operated by:
 
-- **Business name:** [TO COMPLETE: full legal name, e.g. Sistematica Research & Advisory LLC]
-- **Legal form:** [TO COMPLETE: e.g. limited liability company organized under the laws of the State of New York]
-- **Registered address:** [TO COMPLETE: street address, city, state, ZIP code, country]
-- **Registration or tax number:** [TO COMPLETE: e.g. New York DOS ID or EIN, if you choose to publish it]
-- **Email:** [TO COMPLETE: contact email address]
+- **Business name:** Sistematica Research and Advisory, LLC
+- **Legal form:** limited liability company registered in the State of New Jersey, United States
+- **Email:** [sistematicabiz@gmail.com](mailto:sistematicabiz@gmail.com)
 - **Responsible for the content:** Laura Segafredo
 
 You can also reach us through the [contact form](/#contact).
@@ -24,7 +22,7 @@ By using this website you agree to these terms. If you do not agree, please do n
 
 ### Information only, not advice
 
-The content of this website describes Sistematica's research and advisory work. It is general information. It is not investment, financial, legal, tax or accounting advice, and it is not an offer or a solicitation to buy or sell any security or financial product. [TO CONFIRM: Sistematica is not registered as an investment adviser or broker-dealer.] Do not act on anything you read here without advice that takes your own situation into account.
+The content of this website describes Sistematica's research and advisory work. It is general information. It is not investment, financial, legal, tax or accounting advice, and it is not an offer or a solicitation to buy or sell any security or financial product. Sistematica is not a registered investment adviser or broker-dealer, and it does not recommend investment products. Its work concerns research and indices, which are not directly investable. Do not act on anything you read here without advice that takes your own situation into account.
 
 ### Engagements
 
@@ -44,7 +42,7 @@ We take care to keep this website accurate, but it is provided "as is", without 
 
 ### Governing law
 
-These terms are governed by the laws of [TO CONFIRM: the State of New York, United States], and disputes are subject to the courts of [TO CONFIRM: New York County, New York]. This does not limit any mandatory consumer protection you have under the law of the country where you live.
+These terms are governed by the laws of the State of New Jersey, United States, and disputes are subject to the courts of the State of New Jersey. This does not limit any mandatory consumer protection you have under the law of the country where you live.
 
 ### Changes
 

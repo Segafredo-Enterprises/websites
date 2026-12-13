@@ -3,17 +3,17 @@ title: Privacy and cookie policy
 description: How laurasegafredo.com handles personal data from the contact form, and why the site uses no cookies.
 eyebrow: Legal
 heading: Privacy
-updated: "[TO COMPLETE: date of publication, e.g. December 2026]"
+updated: December 2026
 ---
 ## Who is responsible for your data
 
-Laura Segafredo, New York, United States, decides how the personal data collected through this website is used. For any question about your data, write to [TO COMPLETE: contact email address].
+Laura Segafredo, New York, United States, decides how the personal data collected through this website is used. For any question about your data, write to [laura.segafredo@gmail.com](mailto:laura.segafredo@gmail.com).
 
 ## What is collected and why
 
 **Contact form.** When you write through the form, Laura receives your name, your email address and your message. They are used only to reply to you. For visitors in the European Union, the European Economic Area and the United Kingdom, the legal basis is the legitimate interest in answering the messages you send (Article 6(1)(f) GDPR).
 
-**Technical data.** The hosting provider, Netlify, receives the technical data that every browser sends when it opens a web page, such as your IP address, the browser type, the page requested and the time. This data is used to deliver the website and to protect it from abuse. [TO CONFIRM: Netlify Analytics is not enabled on this site.]
+**Technical data.** The hosting provider, Netlify, receives the technical data that every browser sends when it opens a web page, such as your IP address, the browser type, the page requested and the time. This data is used to deliver the website and to protect it from abuse.
 
 This website uses no analytics, advertising or social media tracking tools. Fonts and images are served from the website itself. The lists of recent articles and podcast episodes are copied from Substack when the site is built, so opening a page sends nothing to Substack. If you follow a link to Substack, Apple Podcasts, Spotify or LinkedIn, their own privacy policies apply.
 
@@ -30,11 +30,11 @@ Laura Segafredo and the providers above are in the United States. If you write f
 
 ## How long it is kept
 
-Messages are kept for as long as the conversation they start needs them, and then for no more than [TO CONFIRM: 24 months]. Form submissions are removed from Netlify once they have reached the mailbox [TO CONFIRM]. Technical logs are kept by Netlify for a short period, according to its own policy.
+Form submissions are deleted from Netlify every month, once they have reached the mailbox. The copy in the mailbox is kept only for as long as the conversation it starts needs it. Technical logs are kept by Netlify for a short period, according to its own policy.
 
 ## Your rights
 
-You can ask to access, correct or delete your data, to restrict or object to its use, and to receive it in a portable format. Write to [TO COMPLETE: contact email address]; you will receive a reply within one month. If you are in the European Union, the European Economic Area or the United Kingdom, you can also complain to your data protection authority (in Italy, the Garante per la protezione dei dati personali).
+You can ask to access, correct or delete your data, to restrict or object to its use, and to receive it in a portable format. Write to [laura.segafredo@gmail.com](mailto:laura.segafredo@gmail.com); you will receive a reply within one month. If you are in the European Union, the European Economic Area or the United Kingdom, you can also complain to your data protection authority (in Italy, the Garante per la protezione dei dati personali).
 
 ## Cookies
 

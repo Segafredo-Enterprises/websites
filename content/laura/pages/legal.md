@@ -3,11 +3,11 @@ title: Legal notice and terms of use
 description: Who runs laurasegafredo.com, and the terms that apply when you use this website.
 eyebrow: Legal
 heading: Legal notice
-updated: "[TO COMPLETE: date of publication, e.g. December 2026]"
+updated: December 2026
 ---
 ## Who runs this website
 
-This website, laurasegafredo.com, is the personal website of Laura Segafredo, New York, United States. You can reach her through the [contact form](/#contact) or at [TO COMPLETE: contact email address].
+This website, laurasegafredo.com, is the personal website of Laura Segafredo, New York, United States. You can reach her through the [contact form](/#contact) or at [laura.segafredo@gmail.com](mailto:laura.segafredo@gmail.com).
 
 Her research and advisory practice has its own website, [Sistematica](https://sistematica.biz), with its own [legal notice](https://sistematica.biz/legal/).
 
@@ -33,7 +33,7 @@ This website is provided "as is", without warranties of any kind, and it may cha
 
 ### Governing law
 
-These terms are governed by the laws of [TO CONFIRM: the State of New York, United States]. This does not limit any mandatory consumer protection you have under the law of the country where you live.
+These terms are governed by the laws of the State of New York, United States. This does not limit any mandatory consumer protection you have under the law of the country where you live.
 
 ### Changes
 

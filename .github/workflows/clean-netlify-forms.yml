@@ -1,0 +1,27 @@
+# Deletes the contact-form messages stored on Netlify once a month, as the privacy policies say.
+# The messages also arrive by email, so nothing is lost. Messages from the last 7 days, and spam from the last 30, are kept.
+# Needs the repository secret NETLIFY_AUTH_TOKEN (a Netlify personal access token); without it the job does nothing.
+name: Delete old contact-form messages on Netlify
+
+on:
+  schedule:
+    - cron: "30 5 1 * *" # 05:30 UTC on the 1st of every month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Delete old submissions
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: node scripts/clean-netlify-forms.mjs
