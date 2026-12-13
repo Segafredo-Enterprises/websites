@@ -1,7 +1,8 @@
-{#- Sticky site header: brand mark + main nav (site settings "nav", else sites/<site>/src/_data/nav.yml). -#}
+{#- Sticky site header: brand mark + main nav (site settings "nav", else sites/<site>/src/_data/nav.yml).
+    A "#section" link points at the home page when shown on another page (legal, privacy, 404, thanks). -#}
 <header class="site"><div class="wrap">
   {% include "partials/brand-" + site.id + ".njk" %}
   <nav aria-label="Main"><ul>
-    {%- for item in (site.nav or nav) %}<li><a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>{% endfor -%}
+    {%- for item in (site.nav or nav) %}{% set href = ("/" + item.url) if (item.url.startsWith("#") and page.url != "/") else item.url %}<li><a href="{{ href }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>{% endfor -%}
   </ul></nav>
 </div></header>
