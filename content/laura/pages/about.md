@@ -1,9 +1,11 @@
 ---
 title: About
-description: "About Laura Segafredo, PhD: economist, climate-finance leader, educator, and writer exploring the moral and institutional foundations of economic life."
+description: 'About Laura Segafredo, PhD: economist, climate-finance leader, educator, and writer exploring the moral and institutional foundations of economic life.'
 hero:
   kicker: About · New York City
-  title_lines: [About, Laura]
+  title_lines:
+    - About
+    - Laura
   intro: I am a researcher, advisor, educator, and writer whose work explores the moral and institutional foundations of economic life.
   photo: /media/laura-greentech-nyc.jpg
   photo_alt: Laura Segafredo speaking on stage at Greentech Festival NYC
@@ -36,5 +38,5 @@ appearances:
     - Duke University
   photo: /media/about-event.jpg
   photo_alt: Laura Segafredo shaking hands with then-Fed Chair Jerome Powell at an Economic Club of New York lunch
-  photo_caption: Lunch at the Economic Club of New York with then-Fed Chair Jerome Powell, circa 2023
+  photo_caption: Lunch at the Economic Club of New York with then-Fed Chair Jerome Powell, circa 2024
 ---
