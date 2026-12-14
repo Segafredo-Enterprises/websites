@@ -1,10 +1,11 @@
 ---
 title: Legal notice and terms of use
-description: Who runs laurasegafredo.com, and the terms that apply when you use this website.
+description: Who runs laurasegafredo.com and the terms that apply when you use this website.
 eyebrow: Legal
 heading: Legal notice
 updated: December 2026
 ---
+
 ## Who runs this website
 
 This website, laurasegafredo.com, is the personal website of Laura Segafredo, New York, United States. You can reach her through the [contact form](/#contact) or at [laura.segafredo@gmail.com](mailto:laura.segafredo@gmail.com).
