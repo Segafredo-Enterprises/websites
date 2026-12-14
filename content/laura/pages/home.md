@@ -1,13 +1,17 @@
 ---
 title: Home
-description: "Laura Segafredo is an economist, investor, entrepreneur and educator working across finance, ecology, ethics, and political economy in New York City."
+description: Laura Segafredo is an economist, investor, entrepreneur and educator working across finance, ecology, ethics, and political economy in New York City.
 hero:
-  name_lines: [Laura, Segafredo]
+  name_lines:
+    - Laura
+    - Segafredo
   tagline: Economist, investor, entrepreneur and educator. Lifelong student. Lover of beauty. Aspiring farmer philosopher.
-  intro: "My work spans finance, ecology, ethics, and political economy, from building businesses and advising organizations to teaching, writing, and hosting conversations. What connects these pursuits is a question: how can economic and financial systems better serve human and more-than-human flourishing, ecological resilience, and the common good?"
+  intro: 'My work spans finance, ecology, ethics, and political economy, from building businesses and advising organizations to teaching, writing, and hosting conversations. What connects these pursuits is a question: how can economic and financial systems better serve human and more-than-human flourishing, ecological resilience, and the common good?'
   buttons:
-    - { label: Explore my work, url: "#areas" }
-    - { label: Read Moral Revolution, url: "https://moralrevolution.substack.com/" }
+    - label: Explore my work
+      url: '#areas'
+    - label: Read Moral Revolution
+      url: https://moralrevolution.substack.com/
   photo: /media/headshot.jpg
   photo_alt: Portrait of Laura Segafredo
   photo_caption: New York City
@@ -39,7 +43,10 @@ areas:
     link_label: Speaking and contact
     link_url: /speaking/
 moral_revolution:
-  title_lines: [Moral, Revo&shy;, lution]
+  title_lines:
+    - Moral
+    - Revo&shy;
+    - lution
   photo: /media/moral-revolution-riverside.jpg
   photo_alt: Laura Segafredo and Tony Annett recording the Moral Revolution podcast
   eyebrow: Writing & podcast · with Tony Annett
@@ -50,7 +57,7 @@ moral_revolution:
   latest_label: Latest
 land:
   photo: /media/farminary.jpg
-  photo_alt: Laura Segafredo working a garden bed at the Farminary
+  photo_alt: Laura Segafredo working a garden bed at the Farminary - 2025
   photo_caption: At the Farminary, Princeton
   eyebrow: Land, learning & regeneration
   title: What the soil teaches
